@@ -5,6 +5,7 @@
     en: {
       pageTitle: 'MoStream — Cross-Platform Streaming Ecosystem Showcase',
       skipToContent: 'Skip to main content',
+      navShowcase: 'Showcase',
       navPlatforms: 'Platforms',
       navArchitecture: 'Architecture',
       navEngineering: 'Engineering',
@@ -28,6 +29,17 @@
       capTv: 'Samsung Tizen TV v1.5.3',
       capPc: 'Windows Tauri v2 v1.3.3',
       capMob: 'Android Compose v2.3.4',
+      promoTitle: 'Built as One Connected Cinema Suite',
+      promoLead:
+        'Promotional showcase plates capturing how Smart TV, Windows Desktop, Android Mobile, and Cloudflare Edge Sync work together—click any plate to inspect in full resolution.',
+      promoSyncTitle: 'Cross-Device Continuity & 6-Digit TV Pairing',
+      promoSyncCap: 'Start on Smart TV, resume on Android or Windows PC at the exact second via Cloudflare D1.',
+      promoTvTitle: '10-Foot Living Room Cinema Engine',
+      promoTvCap: 'Zero-framework Vanilla JS for Samsung Tizen TVs with 3×2 HUD, 4-Server failover & 1.05 MB .wgt footprint.',
+      promoPcTitle: 'Native Rust Shell & Floating Trailer PiP',
+      promoPcCap: 'Watch trailers in a floating click-through PiP player while browsing, backed by Rust origin hardening.',
+      promoMobTitle: 'Native Android Compose · Hardened 9 to 16',
+      promoMobCap: '3.48 MB R8 APK with WebP 3-bucket artwork cache, Movie Franchise Parts, and −45% RAM on legacy devices.',
       platformsTitle: 'Hardware-Tuned Clients, One Ecosystem',
       platformsLead:
         'Each screen runs its own purpose-built runtime instead of a single bloated cross-platform wrapper. Switch platforms below to inspect live screenshots, native capabilities, and binary specs.',
@@ -190,6 +202,7 @@
     ar: {
       pageTitle: 'MoStream — معرض منظومة البث متعددة المنصات',
       skipToContent: 'الانتقال إلى المحتوى الرئيسي',
+      navShowcase: 'العرض المرئي',
       navPlatforms: 'المنصات',
       navArchitecture: 'المعمارية',
       navEngineering: 'نقاط القوة',
@@ -213,6 +226,17 @@
       capTv: 'تلفزيون Samsung Tizen v1.5.3',
       capPc: 'ويندوز Tauri v2 v1.3.3',
       capMob: 'أندرويد Compose v2.3.4',
+      promoTitle: 'منظومة سينمائية واحدة متكاملة عبر أجهزتك',
+      promoLead:
+        'لوحات عرض ترويجية مخصصة تجمع التلفزيون والكمبيوتر والموبايل والمزامنة السحابية معاً — اضغط على أي لوحة لمعاينتها بالدقة الكاملة.',
+      promoSyncTitle: 'استكمال فوري بين الأجهزة وربط التلفزيون بـ 6 أرقام',
+      promoSyncCap: 'ابدأ المشاهدة على التلفزيون واستكمل من نفس الثانية على الموبايل أو الكمبيوتر عبر Cloudflare D1.',
+      promoTvTitle: 'محرك سينمائي لتلفزيونات Samsung Tizen',
+      promoTvCap: 'تطبيق Vanilla JS خفيف بدون أُطر مع قائمة 3×2 وتبديل 4 سيرفرات وحزمة .wgt بحجم 1.05 MB فقط.',
+      promoPcTitle: 'تطبيق ويندوز بـ Rust ومشغل التريلر العائم PiP',
+      promoPcCap: 'شاهد الإعلان في نافذة عائمة أثناء تصفح المكتبة مع حماية Rust للروابط وتحديثات SHA-256.',
+      promoMobTitle: 'تطبيق أندرويد Compose أصلي · محصّن من أندرويد 9 إلى 16',
+      promoMobCap: 'حجم 3.48 MB بضغط R8 مع كاش WebP وتجميع أجزاء الأفلام وخفض استهلاك الرام بنسبة 45%.',
       platformsTitle: 'تطبيقات مضبوطة لكل جهاز داخل منظومة واحدة',
       platformsLead:
         'كل شاشة تعمل بمحرك مصمّم خصيصاً لإمكاناتها بدلاً من غلاف واحد بطيء. بدّل بين المنصات بالأسفل لمعاينة لقطات حقيقية ومواصفات الأداء والحجم.',
@@ -481,9 +505,9 @@
   }
 
   function openLightboxFromButton(btn) {
-    const panel = btn.closest('.platform-panel');
-    const triggers = panel
-      ? Array.from(panel.querySelectorAll('[data-lightbox-src]'))
+    const scope = btn.closest('.platform-panel, [data-gallery]');
+    const triggers = scope
+      ? Array.from(scope.querySelectorAll('[data-lightbox-src]'))
       : [btn];
 
     activeLightboxItems = triggers.map((el) => ({

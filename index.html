@@ -28,6 +28,7 @@
 
       <nav class="primary-nav" aria-label="Primary">
         <ul class="nav-list" role="list">
+          <li><a href="#showcase" data-i18n="navShowcase">Showcase</a></li>
           <li><a href="#platforms" data-i18n="navPlatforms">Platforms</a></li>
           <li><a href="#architecture" data-i18n="navArchitecture">Architecture</a></li>
           <li><a href="#engineering" data-i18n="navEngineering">Engineering</a></li>
@@ -115,6 +116,54 @@
       </div>
     </section>
 
+    <!-- PROMOTIONAL MULTI-DEVICE KEYNOTE PLATES -->
+    <section class="section-band promo-band" id="showcase">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <h2 data-i18n="promoTitle">Built as One Connected Cinema Suite</h2>
+            <p class="section-lead" data-i18n="promoLead">
+              Promotional showcase plates capturing how Smart TV, Windows Desktop, Android Mobile, and Cloudflare Edge Sync work together—click any plate to inspect in full resolution.
+            </p>
+          </div>
+        </div>
+
+        <div class="promo-grid" data-gallery="promo">
+          <button type="button" class="shot-card shot-promo" data-lightbox-src="assets/img/promo/promo-sync-ecosystem.png" data-lightbox-title-key="promoSyncTitle" data-lightbox-caption-key="promoSyncCap">
+            <img src="assets/img/promo/promo-sync-ecosystem.png" alt="MoStream Cross-Device Continuity promotional plate showing Samsung Smart TV, Windows Desktop, and Android Mobile synced via Cloudflare D1" width="1920" height="1000" loading="lazy" />
+            <span class="shot-caption">
+              <strong data-i18n="promoSyncTitle">Cross-Device Continuity &amp; 6-Digit TV Pairing</strong>
+              <span data-i18n="promoSyncCap">Start on Smart TV, resume on Android or Windows PC at the exact second via Cloudflare D1.</span>
+            </span>
+          </button>
+
+          <button type="button" class="shot-card shot-promo" data-lightbox-src="assets/img/promo/promo-tv-cinema.png" data-lightbox-title-key="promoTvTitle" data-lightbox-caption-key="promoTvCap">
+            <img src="assets/img/promo/promo-tv-cinema.png" alt="MoStream Samsung Tizen Smart TV 10-Foot Living Room Cinema promotional plate with 3x2 Video Settings HUD and Franchise Collections" width="1920" height="1000" loading="lazy" />
+            <span class="shot-caption">
+              <strong data-i18n="promoTvTitle">10-Foot Living Room Cinema Engine</strong>
+              <span data-i18n="promoTvCap">Zero-framework Vanilla JS for Samsung Tizen TVs with 3×2 HUD, 4-Server failover &amp; 1.05 MB .wgt footprint.</span>
+            </span>
+          </button>
+
+          <button type="button" class="shot-card shot-promo" data-lightbox-src="assets/img/promo/promo-desktop-pip.png" data-lightbox-title-key="promoPcTitle" data-lightbox-caption-key="promoPcCap">
+            <img src="assets/img/promo/promo-desktop-pip.png" alt="MoStream Windows Desktop Rust Tauri v2 promotional plate highlighting Floating Click-Through Trailer PiP and Seasons" width="1920" height="1000" loading="lazy" />
+            <span class="shot-caption">
+              <strong data-i18n="promoPcTitle">Native Rust Shell &amp; Floating Trailer PiP</strong>
+              <span data-i18n="promoPcCap">Watch trailers in a floating click-through PiP player while browsing, backed by Rust origin hardening.</span>
+            </span>
+          </button>
+
+          <button type="button" class="shot-card shot-promo" data-lightbox-src="assets/img/promo/promo-mobile-compose.png" data-lightbox-title-key="promoMobTitle" data-lightbox-caption-key="promoMobCap">
+            <img src="assets/img/promo/promo-mobile-compose.png" alt="MoStream Android Mobile 3-Phone Keynote Fan showcasing Jetpack Compose Home, Franchise Parts, and Pro Browse" width="1920" height="1000" loading="lazy" />
+            <span class="shot-caption">
+              <strong data-i18n="promoMobTitle">Native Android Compose · Hardened 9 to 16</strong>
+              <span data-i18n="promoMobCap">3.48 MB R8 APK with WebP 3-bucket artwork cache, Movie Franchise Parts, and −45% RAM on legacy devices.</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
     <!-- INTERACTIVE PLATFORM STAGE -->
     <section class="section-band platform-band" id="platforms">
       <div class="container">
@@ -166,13 +215,13 @@
 
               <div class="gallery-cinema" data-gallery="tv">
                 <button type="button" class="shot-card shot-lead" data-lightbox-src="assets/img/tv/player-hud.png" data-lightbox-title-key="tvShotHudTitle" data-lightbox-caption-key="tvShotHudCap">
-                  <img src="assets/img/tv/player-hud.png" alt="MoStream Smart TV 3x2 Video Settings HUD showing live provider speed badges, 4 providers, sub-servers, and Wyzie Arabic subtitles" width="1920" height="1080" loading="lazy" />
+                  <img src="assets/img/tv/player-hud.png" alt="MoStream Smart TV 3x2 Video Settings HUD showing live Server 1-4 speed badges, mirrors, and Arabic subtitles" width="1920" height="1080" loading="lazy" />
                   <span class="shot-caption">
                     <strong data-i18n="tvShotHudTitle">3×2 Player Settings HUD</strong>
-                    <span data-i18n="tvShotHudCap">Live provider speed probing (20ms · Fast), 50+ sub-servers, 1-click Skip, Wyzie subtitles &amp; Screen Fit.</span>
+                    <span data-i18n="tvShotHudCap">Live server speed probing (15ms · Fast), 50+ sub-servers, 1-click Skip, Arabic/English subtitles &amp; Screen Fit.</span>
                   </span>
                 </button>
-                <div class="gallery-grid-2x2">
+                <div class="gallery-grid-3">
                   <button type="button" class="shot-card" data-lightbox-src="assets/img/tv/details.png" data-lightbox-title-key="tvShotDetailsTitle" data-lightbox-caption-key="tvShotDetailsCap">
                     <img src="assets/img/tv/details.png" alt="MoStream Smart TV Title Details showing Spider-Man MCU 4-part franchise collection sorted newest first" width="1920" height="1080" loading="lazy" />
                     <span class="shot-caption">
@@ -192,13 +241,6 @@
                     <span class="shot-caption">
                       <strong data-i18n="tvShotSearchTitle">Pro Discovery &amp; Multi-Facet Search</strong>
                       <span data-i18n="tvShotSearchCap">Exact years, rating 10–5, multi-select genres, 18 bilingual topics &amp; Anime split.</span>
-                    </span>
-                  </button>
-                  <button type="button" class="shot-card" data-lightbox-src="assets/img/tv/settings.png" data-lightbox-title-key="tvShotSettingsTitle" data-lightbox-caption-key="tvShotSettingsCap">
-                    <img src="assets/img/tv/settings.png" alt="MoStream Smart TV Playback, Subtitles, and Safety Settings" width="1920" height="1080" loading="lazy" />
-                    <span class="shot-caption">
-                      <strong data-i18n="tvShotSettingsTitle">Playback, 6-Digit Pairing &amp; Safety</strong>
-                      <span data-i18n="tvShotSettingsCap">Auto-Fastest routing, per-title server memory, GuardianPin &amp; ContentShield.</span>
                     </span>
                   </button>
                 </div>
@@ -238,9 +280,9 @@
                     <span data-i18n="pcShotPipCap">Keep trailers playing in a draggable floating window while browsing shelves or opening other titles.</span>
                   </span>
                 </button>
-                <div class="gallery-grid-2x2">
+                <div class="gallery-grid-3">
                   <button type="button" class="shot-card shot-desktop" data-lightbox-src="assets/img/desktop/player-hud.png" data-lightbox-title-key="pcShotHudTitle" data-lightbox-caption-key="pcShotHudCap">
-                    <img src="assets/img/desktop/player-hud.png" alt="MoStream Desktop 3x2 Video Settings HUD with provider latency badges and sub-server Skip" width="1440" height="900" loading="lazy" />
+                    <img src="assets/img/desktop/player-hud.png" alt="MoStream Desktop 3x2 Video Settings HUD with Server 1-4 latency badges and sub-server Skip" width="1440" height="900" loading="lazy" />
                     <span class="shot-caption">
                       <strong data-i18n="pcShotHudTitle">3×2 HUD &amp; Local .SRT / .VTT Support</strong>
                       <span data-i18n="pcShotHudCap">Hedged dual-race startup, real-time speed badges, forward-only Skip, and custom subtitle files.</span>
@@ -258,13 +300,6 @@
                     <span class="shot-caption">
                       <strong data-i18n="pcShotSearchTitle">Instant Search (Ctrl+K) &amp; Filter Index</strong>
                       <span data-i18n="pcShotSearchCap">Sub-millisecond local QueryIndex paired with live TMDB discovery.</span>
-                    </span>
-                  </button>
-                  <button type="button" class="shot-card shot-desktop" data-lightbox-src="assets/img/desktop/settings.png" data-lightbox-title-key="pcShotSettingsTitle" data-lightbox-caption-key="pcShotSettingsCap">
-                    <img src="assets/img/desktop/settings.png" alt="MoStream Desktop Settings for Streaming Server, Pinned Cache, and Auto-Updater" width="1440" height="900" loading="lazy" />
-                    <span class="shot-caption">
-                      <strong data-i18n="pcShotSettingsTitle">Pinned Cache, Sync &amp; SHA-256 Updater</strong>
-                      <span data-i18n="pcShotSettingsCap">Permanent Top-250/2026+ poster cache, storage meter, and verified Rust installer updates.</span>
                     </span>
                   </button>
                 </div>
@@ -323,13 +358,6 @@
                   <span class="shot-caption">
                     <strong data-i18n="mobShotSearchTitle">Instant Search</strong>
                     <span data-i18n="mobShotSearchCap">Offline-first instant search with WebP cached posters and zero flicker.</span>
-                  </span>
-                </button>
-                <button type="button" class="shot-card shot-phone" data-lightbox-src="assets/img/mobile/settings.png" data-lightbox-title-key="mobShotSettingsTitle" data-lightbox-caption-key="mobShotSettingsCap">
-                  <img src="assets/img/mobile/settings.png" alt="MoStream Android Mobile 4-Tab Settings with Profiles, Cloud Sync, and English/Arabic toggle" width="640" height="1428" loading="lazy" />
-                  <span class="shot-caption">
-                    <strong data-i18n="mobShotSettingsTitle">4-Tab Settings &amp; Sync</strong>
-                    <span data-i18n="mobShotSettingsCap">General, Playback, Storage &amp; Updates, Safety, and instant RTL/LTR switch.</span>
                   </span>
                 </button>
               </div>
