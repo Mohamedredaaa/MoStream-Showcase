@@ -122,6 +122,8 @@
       topoD1Desc: '10 Tables · Monotonic seq · Tombstones · Watermarks',
       topoCoreDesc: '7,451 Titles · Movie Collections · ContentShield · FilterEngine',
       topoTmdbDesc: '24h Delta Refresh · Cast · Air Dates',
+      topoMeshTitle: '4-Server Streaming Mesh',
+      topoMeshDesc: 'Server 1 · Server 2 · Server 3 · Server 4',
 
       simTitle: 'Interactive Failover & Sub-Server Skip',
       simSub:
@@ -133,15 +135,16 @@
       simTimelineFrozen: 'Timeline Frozen at 00:00 (handshaking)',
       simTimelinePlaying: 'Playback Locked · Timeline Resumed',
       simTimelineExhausted: 'All 12 slots tried · 8-Scenario Diagnostics Shown',
-      simNoteModern: 'Fastest-first order: CineSrc → VidEasy → VidFast → VidCore. Click Skip to advance without restarting the loop.',
-      simNoteLegacy: 'Legacy WebView detected (Chromium < 105): ES2020-safe VidFast & VidCore promoted first; VidEasy routed to vidy.st.',
+      simNoteModern: 'Fastest-first order: Server 1 → Server 2 → Server 3 → Server 4. Click Skip to advance without restarting the loop.',
+      simNoteLegacy: 'Legacy WebView detected (Chromium < 105): ES2020-safe Server 3 & Server 4 promoted first; Server 2 routed to legacy-safe mirror.',
       simNoteSkipped: 'Skipped slow mirror forward-only — now testing {provider} ({mirror}). Zero reloop.',
       simNoteExhausted: 'Every untried sub-server swept once. Displaying human-readable bilingual Stream Diagnostics.',
 
       strengthsTitle: 'Engineering Decisions That Set MoStream Apart',
       strengthsLead:
         'Every architectural feature solved a real production failure observed on actual living-room TVs, mid-range Android 9 phones, and Windows laptops.',
-      str1Title: 'Smart 4-Provider Playback & 8-Scenario Diagnostics',
+      str1Title: 'Smart 4-Server Playback & 8-Scenario Diagnostics',
+      str1Tag: 'Server 1 · Server 2 · Server 3 · Server 4',
       str1Body:
         'Probes latency across all 4 providers, runs a natural per-provider sub-server sweep across 50+ mirrors with hedged dual-race startup on Desktop & Mobile, freezes the timeline until confirmed playback, and translates DNS blocks, timeouts, or offline embeds into human-readable bilingual recovery diagnostics.',
       str2Title: 'Android 9 & Huawei EMUI WebView Hardening',
@@ -304,10 +307,12 @@
       topoD1Desc: '10 جداول SQLite · تسلسل تصاعدي · علامات الحذف ومسح السجل',
       topoCoreDesc: '7,451 عمل · تجميع السلاسل · ContentShield · محرك الفلترة',
       topoTmdbDesc: 'تحديث دلتا يومي · الممثلين · مواعيد عرض الحلقات',
+      topoMeshTitle: 'شبكة البث (4 سيرفرات)',
+      topoMeshDesc: 'سيرفر 1 · سيرفر 2 · سيرفر 3 · سيرفر 4',
 
       simTitle: 'محاكي التبديل الذكي وتخطي السيرفر البطيء',
       simSub:
-        'جرّب كيف يرتّب MoStream المزودين من الأسرع للأبطأ، ويجمد التايم لاين حتى يبدأ العرض الفعلي، ويتخطى السيرفر الفرعي البطيء للأمام بدون رجوع لبداية اللوب.',
+        'جرّب كيف يرتّب MoStream السيرفرات من الأسرع للأبطأ، ويجمد التايم لاين حتى يبدأ العرض الفعلي، ويتخطى السيرفر الفرعي البطيء للأمام بدون رجوع لبداية اللوب.',
       simSkipBtn: 'تخطي السيرفر البطيء (Skip)',
       simResetBtn: 'إعادة الفحص',
       simLegacyOff: 'وضع أندرويد 9: معطّل',
@@ -315,15 +320,16 @@
       simTimelineFrozen: 'التايم لاين مجمد عند 00:00 حتى يبدأ الفيديو',
       simTimelinePlaying: 'الفيديو يعمل بثبات · التايم لاين مفعّل',
       simTimelineExhausted: 'تم فحص الـ 12 سيرفر · عرض تشخيص الأخطاء',
-      simNoteModern: 'ترتيب الأسرع تلقائياً: CineSrc ← VidEasy ← VidFast ← VidCore. اضغط Skip للانتقال للسيرفر الفرعي التالي بدون إعادة اللوب.',
-      simNoteLegacy: 'تم رصد محرك WebView قديم (Chromium < 105): تقديم VidFast وVidCore المتوافقين أولاً وتحويل VidEasy إلى vidy.st.',
+      simNoteModern: 'ترتيب الأسرع تلقائياً: سيرفر 1 ← سيرفر 2 ← سيرفر 3 ← سيرفر 4. اضغط Skip للانتقال للسيرفر الفرعي التالي بدون إعادة اللوب.',
+      simNoteLegacy: 'تم رصد محرك WebView قديم (Chromium < 105): تقديم سيرفر 3 وسيرفر 4 المتوافقين أولاً وتحويل سيرفر 2 لمسار متوافق.',
       simNoteSkipped: 'تم تخطي السيرفر البطيء للأمام — جاري التشغيل على {provider} ({mirror}) بدون إعادة من البداية.',
-      simNoteExhausted: 'تم المرور على جميع السيرفرات الفرعية مرة واحدة، ويعرض التطبيق الآن تشخيصاً واضحاً لسبب العطل (DNS / حظر / توقف المزود).',
+      simNoteExhausted: 'تم المرور على جميع السيرفرات الفرعية مرة واحدة، ويعرض التطبيق الآن تشخيصاً واضحاً لسبب العطل (DNS / حظر / توقف السيرفر).',
 
       strengthsTitle: 'نقاط القوة الهندسية في MoStream',
       strengthsLead:
         'كل قرار هندسي في المشروع جاء لحل تحدٍّ واقعي على أجهزة حقيقية: تلفزيونات برام محدودة، هواتف أندرويد 9، وأجهزة ويندوز.',
-      str1Title: 'محرك تشغيل ذكي بـ 4 مزودين وتشخيص 8 سيناريوهات للأخطاء',
+      str1Title: 'محرك تشغيل ذكي بـ 4 سيرفرات وتشخيص 8 سيناريوهات للأخطاء',
+      str1Tag: 'سيرفر 1 · سيرفر 2 · سيرفر 3 · سيرفر 4',
       str1Body:
         'يقيس سرعة الاستجابة للمزودين الأربعة، يمر بسلاسة على أكثر من 50 سيرفر فرعي مع تشغيل مزدوج متسابق على الديسكتوب والموبايل، يجمد التايم لاين حتى تأكيد العرض الفعلي، ويترجم أعطال الـ DNS والحظر وتوقف السيرفر إلى رسائل واضحة قابلة للحل.',
       str2Title: 'تحصين أندرويد 9 ومحرك Huawei EMUI WebView',
@@ -534,19 +540,19 @@
     });
   }
 
-  // Interactive 4-Provider Failover & Android 9 Legacy Mode Simulator
+  // Interactive 4-Server Failover & Android 9 Legacy Mode Simulator (anonymized server labels)
   const MODERN_PROVIDERS = [
-    { id: 'cinesrc', name: 'CineSrc', latency: '14ms', mirrors: ['Auto', 'Nebula', 'Light'], legacyDemoted: false },
-    { id: 'videasy', name: 'VidEasy', latency: '19ms', mirrors: ['Auto', 'vidy.st', 'Neon'], legacyDemoted: false },
-    { id: 'vidfast', name: 'VidFast', latency: '22ms', mirrors: ['Auto', 'Alpha', 'Iron'], legacyDemoted: false },
-    { id: 'vidcore', name: 'VidCore', latency: '26ms', mirrors: ['Auto', 'Prime', 'Edge'], legacyDemoted: false },
+    { id: 'server-1', nameEn: 'Server 1', nameAr: 'سيرفر 1', latency: '14ms', mirrors: ['Auto', 'Node 1', 'Node 2'], legacyDemoted: false },
+    { id: 'server-2', nameEn: 'Server 2', nameAr: 'سيرفر 2', latency: '19ms', mirrors: ['Auto', 'Node 1', 'Node 2'], legacyDemoted: false },
+    { id: 'server-3', nameEn: 'Server 3', nameAr: 'سيرفر 3', latency: '22ms', mirrors: ['Auto', 'Node 1', 'Node 2'], legacyDemoted: false },
+    { id: 'server-4', nameEn: 'Server 4', nameAr: 'سيرفر 4', latency: '26ms', mirrors: ['Auto', 'Node 1', 'Node 2'], legacyDemoted: false },
   ];
 
   const LEGACY_PROVIDERS = [
-    { id: 'vidfast', name: 'VidFast', latency: '22ms · ES2020', mirrors: ['Auto', 'Alpha', 'Iron'], legacyDemoted: false },
-    { id: 'vidcore', name: 'VidCore', latency: '26ms · ES2020', mirrors: ['Auto', 'Prime', 'Edge'], legacyDemoted: false },
-    { id: 'videasy', name: 'VidEasy', latency: '28ms · vidy.st', mirrors: ['vidy.st', 'Mirror-2', 'Neon'], legacyDemoted: false },
-    { id: 'cinesrc', name: 'CineSrc', latency: 'Fallback', mirrors: ['Nebula', 'Light', 'Flux'], legacyDemoted: true },
+    { id: 'server-3', nameEn: 'Server 3', nameAr: 'سيرفر 3', latency: '22ms · ES2020', mirrors: ['Auto', 'Node 1', 'Node 2'], legacyDemoted: false },
+    { id: 'server-4', nameEn: 'Server 4', nameAr: 'سيرفر 4', latency: '26ms · ES2020', mirrors: ['Auto', 'Node 1', 'Node 2'], legacyDemoted: false },
+    { id: 'server-2', nameEn: 'Server 2', nameAr: 'سيرفر 2', latency: '28ms · Compat', mirrors: ['Compat-1', 'Node 2', 'Node 3'], legacyDemoted: false },
+    { id: 'server-1', nameEn: 'Server 1', nameAr: 'سيرفر 1', latency: 'Fallback', mirrors: ['Node 1', 'Node 2', 'Node 3'], legacyDemoted: true },
   ];
 
   let simLegacyMode = false;
@@ -582,7 +588,7 @@
       top.className = 'provider-slot-top';
       const name = document.createElement('span');
       name.className = 'provider-name';
-      name.textContent = prov.name;
+      name.textContent = currentLang === 'ar' ? prov.nameAr : prov.nameEn;
       const pill = document.createElement('span');
       pill.className = 'latency-pill' + (prov.legacyDemoted ? ' is-legacy-demoted' : '');
       pill.textContent = prov.latency;
@@ -610,11 +616,12 @@
       simStatusText.textContent = dict.simNoteExhausted;
     } else if (simStatusKind === 'skipped') {
       const prov = providers[activeProviderIdx];
+      const provLabel = currentLang === 'ar' ? prov.nameAr : prov.nameEn;
       const mirror = prov.mirrors[activeMirrorIdx];
       simTimelineBadge.textContent = dict.simTimelineFrozen;
       simTimelineBadge.classList.remove('is-playing');
       simStatusText.textContent = dict.simNoteSkipped
-        .replace('{provider}', prov.name)
+        .replace('{provider}', provLabel)
         .replace('{mirror}', mirror);
     } else {
       simTimelineBadge.textContent = dict.simTimelinePlaying;
