@@ -682,6 +682,23 @@
     applyLanguage(currentLang === 'en' ? 'ar' : 'en');
   });
 
+  // Ensure clicking the header logo or "Back to Top" always scrolls to y = 0 (even on repeated clicks)
+  const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelectorAll('a[href="#top"]').forEach((link) => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({
+        top: 0,
+        behavior: reducedMotionQuery.matches ? 'auto' : 'smooth',
+      });
+      if (window.location.hash) {
+        try {
+          history.replaceState(null, '', window.location.pathname + window.location.search);
+        } catch (_) {}
+      }
+    });
+  });
+
   let savedLang = 'en';
   try {
     const stored = localStorage.getItem('mostream_showcase_lang');
