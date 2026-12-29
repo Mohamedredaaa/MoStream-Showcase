@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0b0c10" />
+  <title>MoStream — Cross-Platform Streaming Ecosystem Showcase</title>
+  <meta name="description" content="MoStream is a unified cross-platform streaming suite engineered natively for Samsung Tizen Smart TV, Windows Desktop PC (Rust + Tauri v2), Android Mobile (Kotlin + Jetpack Compose), and Cloudflare Workers + D1 Cloud Sync." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="MoStream — Cross-Platform Streaming Ecosystem" />
+  <meta property="og:description" content="One unified streaming suite tuned individually for Samsung Smart TV, Windows Desktop PC, Android Mobile, and Cloudflare Edge Sync. 1,585 unit tests + 13 live E2E tests." />
+  <meta property="og:image" content="assets/img/hero-showcase.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="assets/img/brand-mark.png" />
+  <link rel="preload" as="image" href="assets/img/hero-showcase.png" fetchpriority="high" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skipToContent">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="MoStream Home">
+        <img src="assets/img/brand-mark.png" alt="" class="brand-mark" width="38" height="32" />
+        <span class="brand-wordmark">Mo<span class="brand-accent">Stream</span></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-list" role="list">
+          <li><a href="#platforms" data-i18n="navPlatforms">Platforms</a></li>
+          <li><a href="#architecture" data-i18n="navArchitecture">Architecture</a></li>
+          <li><a href="#engineering" data-i18n="navEngineering">Engineering</a></li>
+          <li><a href="#verification" data-i18n="navVerification">Verification</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch language between English and Arabic">
+          <span class="lang-opt" data-lang-opt="en">EN</span>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <span class="lang-opt" data-lang-opt="ar" lang="ar">عربي</span>
+        </button>
+        <a href="#platforms" class="btn-header-cta" data-i18n="headerCta">Explore Suite</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- FIRST VIEWPORT: THEATRICAL SCREENING ROOM -->
+    <section class="hero-stage" id="hero-stage">
+      <div class="container hero-grid">
+        <div class="hero-editorial">
+          <h1 class="hero-title" id="hero-heading" tabindex="-1" data-i18n="heroTitle">One streaming suite. Built natively for every screen.</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            Four production runtimes from one unified monorepo—zero-framework Vanilla JS for Samsung Tizen TVs, Rust &amp; Tauri v2 for Windows PCs, Kotlin &amp; Jetpack Compose for Android phones, synchronized on Cloudflare Workers &amp; D1.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#platforms" class="btn btn-primary" id="hero-primary-action">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4l15 8-15 8V4z" fill="currentColor"/></svg>
+              <span data-i18n="heroPrimaryCta">Explore All 4 Platforms</span>
+            </a>
+            <a href="#architecture" class="btn btn-secondary">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+              <span data-i18n="heroSecondaryCta">Inspect Architecture</span>
+            </a>
+          </div>
+
+          <dl class="proof-strip" aria-label="Release telemetry">
+            <div class="proof-item">
+              <dt data-i18n="proofTestsLabel">Automated Tests</dt>
+              <dd><span class="mono-num">1,585</span> <span class="proof-sub" data-i18n="proofTestsSub">+ 13 E2E</span></dd>
+            </div>
+            <div class="proof-item">
+              <dt data-i18n="proofBinariesLabel">Shipped Footprint</dt>
+              <dd><span class="mono-num">1.05–3.48</span> <span class="proof-sub">MB</span></dd>
+            </div>
+            <div class="proof-item">
+              <dt data-i18n="proofCatalogLabel">Offline Catalog</dt>
+              <dd><span class="mono-num">7,451</span> <span class="proof-sub" data-i18n="proofCatalogSub">titles</span></dd>
+            </div>
+            <div class="proof-item">
+              <dt data-i18n="proofReleaseLabel">Unified Release</dt>
+              <dd><span class="mono-num">v2.4.4</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-screen-frame" id="hero-visual">
+          <button type="button" class="stage-zoom-trigger" data-lightbox-src="assets/img/hero-showcase.png" data-lightbox-title-key="heroBannerTitle" data-lightbox-caption-key="heroBannerCaption" aria-label="Enlarge unified multi-device showcase">
+            <img
+              src="assets/img/hero-showcase.png"
+              alt="MoStream unified multi-device showcase displaying Samsung Smart TV, Windows Desktop with floating Trailer PiP, and Android Mobile Compose interfaces"
+              width="1920"
+              height="1020"
+              fetchpriority="high"
+            />
+            <span class="zoom-hint" aria-hidden="true">
+              <svg class="icon-sm" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+              <span data-i18n="inspectFull">Inspect full view</span>
+            </span>
+          </button>
+          <figcaption class="hero-caption">
+            <span class="caption-dot dot-tv" aria-hidden="true"></span>
+            <span data-i18n="capTv">Samsung Tizen TV v1.5.3</span>
+            <span class="caption-sep" aria-hidden="true">·</span>
+            <span class="caption-dot dot-pc" aria-hidden="true"></span>
+            <span data-i18n="capPc">Windows Tauri v2 v1.3.3</span>
+            <span class="caption-sep" aria-hidden="true">·</span>
+            <span class="caption-dot dot-mob" aria-hidden="true"></span>
+            <span data-i18n="capMob">Android Compose v2.3.4</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE PLATFORM STAGE -->
+    <section class="section-band platform-band" id="platforms">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <h2 data-i18n="platformsTitle">Hardware-Tuned Clients, One Ecosystem</h2>
+            <p class="section-lead" data-i18n="platformsLead">
+              Each screen runs its own purpose-built runtime instead of a single bloated cross-platform wrapper. Switch platforms below to inspect live screenshots, native capabilities, and binary specs.
+            </p>
+          </div>
+
+          <div class="platform-tablist" role="tablist" aria-label="MoStream platforms">
+            <button type="button" role="tab" id="tab-tv" class="platform-tab" aria-selected="true" data-platform="tv">
+              <svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <span data-i18n="tabTv">Samsung Smart TV</span>
+            </button>
+            <button type="button" role="tab" id="tab-desktop" class="platform-tab" aria-selected="false" tabindex="-1" data-platform="desktop">
+              <svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M2 20h20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <span data-i18n="tabDesktop">Windows Desktop</span>
+            </button>
+            <button type="button" role="tab" id="tab-mobile" class="platform-tab" aria-selected="false" tabindex="-1" data-platform="mobile">
+              <svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2.5" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M11 18h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <span data-i18n="tabMobile">Android Mobile</span>
+            </button>
+            <button type="button" role="tab" id="tab-worker" class="platform-tab" aria-selected="false" tabindex="-1" data-platform="worker">
+              <svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M4 6v6c0 1.66 3.58 3 8 3s8-1.34 8-3V6M4 12v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>
+              <span data-i18n="tabWorker">Cloud Sync Edge</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="platform-panels">
+          <!-- TV PANEL -->
+          <div role="tabpanel" id="panel-tv" aria-labelledby="tab-tv" class="platform-panel">
+            <div class="panel-stage">
+              <div class="panel-meta-row">
+                <div>
+                  <h3 class="panel-title" data-i18n="tvTitle">Samsung Tizen Smart TV Runtime</h3>
+                  <p class="panel-summary" data-i18n="tvSummary">
+                    Zero-framework ES2020 Vanilla JS engineered for low-RAM Samsung TVs (Tizen 2.3+). Boots from a &lt; 65 KB critical catalog slice, navigates every screen via deterministic 2D D-pad spatial focus, and packages cleanly into a 1.05 MB signed .wgt widget.
+                  </p>
+                </div>
+                <dl class="spec-pills">
+                  <div><dt data-i18n="specVersion">Version</dt><dd class="mono-num">v1.5.3</dd></div>
+                  <div><dt data-i18n="specArtifact">Package</dt><dd class="mono-num">1.05 MB .wgt</dd></div>
+                  <div><dt data-i18n="specTests">Tests</dt><dd class="mono-num">702 + 6 E2E</dd></div>
+                </dl>
+              </div>
+
+              <div class="gallery-cinema" data-gallery="tv">
+                <button type="button" class="shot-card shot-lead" data-lightbox-src="assets/img/tv/player-hud.png" data-lightbox-title-key="tvShotHudTitle" data-lightbox-caption-key="tvShotHudCap">
+                  <img src="assets/img/tv/player-hud.png" alt="MoStream Smart TV 3x2 Video Settings HUD showing live provider speed badges, 4 providers, sub-servers, and Wyzie Arabic subtitles" width="1920" height="1080" loading="lazy" />
+                  <span class="shot-caption">
+                    <strong data-i18n="tvShotHudTitle">3×2 Player Settings HUD</strong>
+                    <span data-i18n="tvShotHudCap">Live provider speed probing (20ms · Fast), 50+ sub-servers, 1-click Skip, Wyzie subtitles &amp; Screen Fit.</span>
+                  </span>
+                </button>
+                <div class="gallery-grid-2x2">
+                  <button type="button" class="shot-card" data-lightbox-src="assets/img/tv/details.png" data-lightbox-title-key="tvShotDetailsTitle" data-lightbox-caption-key="tvShotDetailsCap">
+                    <img src="assets/img/tv/details.png" alt="MoStream Smart TV Title Details showing Spider-Man MCU 4-part franchise collection sorted newest first" width="1920" height="1080" loading="lazy" />
+                    <span class="shot-caption">
+                      <strong data-i18n="tvShotDetailsTitle">Movie Franchise Collections</strong>
+                      <span data-i18n="tvShotDetailsCap">Multi-part franchises grouped newest-first with cast pills and watchlist sync.</span>
+                    </span>
+                  </button>
+                  <button type="button" class="shot-card" data-lightbox-src="assets/img/tv/home.png" data-lightbox-title-key="tvShotHomeTitle" data-lightbox-caption-key="tvShotHomeCap">
+                    <img src="assets/img/tv/home.png" alt="MoStream Smart TV 1080p Home Screen with hero spotlight and remote color shortcuts" width="1920" height="1080" loading="lazy" />
+                    <span class="shot-caption">
+                      <strong data-i18n="tvShotHomeTitle">10-Foot Home &amp; Remote Shortcuts</strong>
+                      <span data-i18n="tvShotHomeCap">Two-stage boot hydration with TV color-key bindings and RTL/LTR switch.</span>
+                    </span>
+                  </button>
+                  <button type="button" class="shot-card" data-lightbox-src="assets/img/tv/search.png" data-lightbox-title-key="tvShotSearchTitle" data-lightbox-caption-key="tvShotSearchCap">
+                    <img src="assets/img/tv/search.png" alt="MoStream Smart TV Search and multi-facet filter bar" width="1920" height="1080" loading="lazy" />
+                    <span class="shot-caption">
+                      <strong data-i18n="tvShotSearchTitle">Pro Discovery &amp; Multi-Facet Search</strong>
+                      <span data-i18n="tvShotSearchCap">Exact years, rating 10–5, multi-select genres, 18 bilingual topics &amp; Anime split.</span>
+                    </span>
+                  </button>
+                  <button type="button" class="shot-card" data-lightbox-src="assets/img/tv/settings.png" data-lightbox-title-key="tvShotSettingsTitle" data-lightbox-caption-key="tvShotSettingsCap">
+                    <img src="assets/img/tv/settings.png" alt="MoStream Smart TV Playback, Subtitles, and Safety Settings" width="1920" height="1080" loading="lazy" />
+                    <span class="shot-caption">
+                      <strong data-i18n="tvShotSettingsTitle">Playback, 6-Digit Pairing &amp; Safety</strong>
+                      <span data-i18n="tvShotSettingsCap">Auto-Fastest routing, per-title server memory, GuardianPin &amp; ContentShield.</span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+
+              <ul class="capability-list" role="list">
+                <li data-i18n="tvCap1">Two-stage catalog hydration (<code>catalog-boot.js</code> &lt; 65 KB + idle full merge) staying strictly under the 2,500 KB Tizen unpacked budget.</li>
+                <li data-i18n="tvCap2">Enter-to-Edit 2D D-pad stepper locks for Subtitle Font Size, Brightness, Volume, and Screen Fit without losing focus.</li>
+                <li data-i18n="tvCap3">6-digit AES-256-GCM pairing links a Smart TV to your personal Cloud Sync account in seconds without remote password typing.</li>
+                <li data-i18n="tvCap4">Unreleased TV episode badges, season release counters, Next-Episode guard, and 2-press force-try gate.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- DESKTOP PANEL -->
+          <div role="tabpanel" id="panel-desktop" aria-labelledby="tab-desktop" class="platform-panel" hidden="until-found">
+            <div class="panel-stage">
+              <div class="panel-meta-row">
+                <div>
+                  <h3 class="panel-title" data-i18n="pcTitle">Windows Desktop PC (Rust + Tauri v2)</h3>
+                  <p class="panel-summary" data-i18n="pcSummary">
+                    Native Windows application compiled with Rust Tauri v2, WebView2, and LTO strip optimization. Features an exclusive floating click-through Trailer Picture-in-Picture player, zero-crate Rust origin hardening, Pinned IndexedDB artwork caching, and SHA-256 verified in-app updates.
+                  </p>
+                </div>
+                <dl class="spec-pills">
+                  <div><dt data-i18n="specVersion">Version</dt><dd class="mono-num">v1.3.3</dd></div>
+                  <div><dt data-i18n="specArtifact">Installers</dt><dd class="mono-num">2.94 MB NSIS</dd></div>
+                  <div><dt data-i18n="specTests">Tests</dt><dd class="mono-num">692 + 19 Rust</dd></div>
+                </dl>
+              </div>
+
+              <div class="gallery-cinema" data-gallery="desktop">
+                <button type="button" class="shot-card shot-lead shot-desktop" data-lightbox-src="assets/img/desktop/trailer-pip.png" data-lightbox-title-key="pcShotPipTitle" data-lightbox-caption-key="pcShotPipCap">
+                  <img src="assets/img/desktop/trailer-pip.png" alt="MoStream Windows Desktop with floating click-through Trailer Picture-in-Picture player over catalog shelves" width="1440" height="900" loading="lazy" />
+                  <span class="shot-caption">
+                    <strong data-i18n="pcShotPipTitle">Floating Click-Through Trailer PiP</strong>
+                    <span data-i18n="pcShotPipCap">Keep trailers playing in a draggable floating window while browsing shelves or opening other titles.</span>
+                  </span>
+                </button>
+                <div class="gallery-grid-2x2">
+                  <button type="button" class="shot-card shot-desktop" data-lightbox-src="assets/img/desktop/player-hud.png" data-lightbox-title-key="pcShotHudTitle" data-lightbox-caption-key="pcShotHudCap">
+                    <img src="assets/img/desktop/player-hud.png" alt="MoStream Desktop 3x2 Video Settings HUD with provider latency badges and sub-server Skip" width="1440" height="900" loading="lazy" />
+                    <span class="shot-caption">
+                      <strong data-i18n="pcShotHudTitle">3×2 HUD &amp; Local .SRT / .VTT Support</strong>
+                      <span data-i18n="pcShotHudCap">Hedged dual-race startup, real-time speed badges, forward-only Skip, and custom subtitle files.</span>
+                    </span>
+                  </button>
+                  <button type="button" class="shot-card shot-desktop" data-lightbox-src="assets/img/desktop/details.png" data-lightbox-title-key="pcShotDetailsTitle" data-lightbox-caption-key="pcShotDetailsCap">
+                    <img src="assets/img/desktop/details.png" alt="MoStream Desktop Series Details with official trailers carousel and season episodes" width="1440" height="900" loading="lazy" />
+                    <span class="shot-caption">
+                      <strong data-i18n="pcShotDetailsTitle">Multi-Trailer Carousel &amp; Wrapped Seasons</strong>
+                      <span data-i18n="pcShotDetailsCap">Official trailers, teasers, cast credits, and wrapped 10+ season episode navigation.</span>
+                    </span>
+                  </button>
+                  <button type="button" class="shot-card shot-desktop" data-lightbox-src="assets/img/desktop/search.png" data-lightbox-title-key="pcShotSearchTitle" data-lightbox-caption-key="pcShotSearchCap">
+                    <img src="assets/img/desktop/search.png" alt="MoStream Desktop Instant Search and Pro Filters" width="1440" height="900" loading="lazy" />
+                    <span class="shot-caption">
+                      <strong data-i18n="pcShotSearchTitle">Instant Search (Ctrl+K) &amp; Filter Index</strong>
+                      <span data-i18n="pcShotSearchCap">Sub-millisecond local QueryIndex paired with live TMDB discovery.</span>
+                    </span>
+                  </button>
+                  <button type="button" class="shot-card shot-desktop" data-lightbox-src="assets/img/desktop/settings.png" data-lightbox-title-key="pcShotSettingsTitle" data-lightbox-caption-key="pcShotSettingsCap">
+                    <img src="assets/img/desktop/settings.png" alt="MoStream Desktop Settings for Streaming Server, Pinned Cache, and Auto-Updater" width="1440" height="900" loading="lazy" />
+                    <span class="shot-caption">
+                      <strong data-i18n="pcShotSettingsTitle">Pinned Cache, Sync &amp; SHA-256 Updater</strong>
+                      <span data-i18n="pcShotSettingsCap">Permanent Top-250/2026+ poster cache, storage meter, and verified Rust installer updates.</span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+
+              <ul class="capability-list" role="list">
+                <li data-i18n="pcCap1">Rust <code>navigation_policy.rs</code> enforces a strict origin/scheme allowlist and feeds subframe HTTP/network failures into Stream Diagnostics.</li>
+                <li data-i18n="pcCap2">Zero-dependency FIPS 180-4 SHA-256 + <code>MZ</code>/OLE magic-byte verification inside Rust before launching downloaded NSIS/MSI updates.</li>
+                <li data-i18n="pcCap3">Native fullscreen (<code>F11</code> / <code>F</code>), <code>Ctrl+K</code> quick search, mouse shelf chevrons, and portable 4.58 MB single-file <code>.exe</code> build.</li>
+                <li data-i18n="pcCap4">3-bucket IndexedDB cache separating permanent Pinned <code>w185</code> posters from bounded temporary posters and <code>w780</code> backdrops.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- MOBILE PANEL -->
+          <div role="tabpanel" id="panel-mobile" aria-labelledby="tab-mobile" class="platform-panel" hidden="until-found">
+            <div class="panel-stage">
+              <div class="panel-meta-row">
+                <div>
+                  <h3 class="panel-title" data-i18n="mobTitle">Android Mobile (Kotlin + Jetpack Compose + Media3)</h3>
+                  <p class="panel-summary" data-i18n="mobSummary">
+                    Native Android client crafted in Kotlin and Jetpack Compose with R8 full-mode shrinking (3.48 MB APK), 3-bucket WebP artwork storage (~50% smaller), a clean 4-tab Settings architecture, and automatic Android 9 / Huawei EMUI WebView compatibility &amp; crash recovery.
+                  </p>
+                </div>
+                <dl class="spec-pills">
+                  <div><dt data-i18n="specVersion">Version</dt><dd class="mono-num">v2.3.4 (vc 9)</dd></div>
+                  <div><dt data-i18n="specArtifact">R8 APK</dt><dd class="mono-num">3.48 MB</dd></div>
+                  <div><dt data-i18n="specTests">Tests</dt><dd class="mono-num">151 + 4 Live E2E</dd></div>
+                </dl>
+              </div>
+
+              <div class="mobile-gallery" data-gallery="mobile">
+                <button type="button" class="shot-card shot-phone" data-lightbox-src="assets/img/mobile/home.png" data-lightbox-title-key="mobShotHomeTitle" data-lightbox-caption-key="mobShotHomeCap">
+                  <img src="assets/img/mobile/home.png" alt="MoStream Android Mobile Home Screen with Hero Banner and Top 10 Today" width="640" height="1428" loading="lazy" />
+                  <span class="shot-caption">
+                    <strong data-i18n="mobShotHomeTitle">Home &amp; Top 10</strong>
+                    <span data-i18n="mobShotHomeCap">Hero poster card, franchise part badges, and daily delta sync.</span>
+                  </span>
+                </button>
+                <button type="button" class="shot-card shot-phone" data-lightbox-src="assets/img/mobile/details.png" data-lightbox-title-key="mobShotDetailsTitle" data-lightbox-caption-key="mobShotDetailsCap">
+                  <img src="assets/img/mobile/details.png" alt="MoStream Android Mobile Movie Detail Sheet with 4-Part Franchise Collection" width="640" height="1428" loading="lazy" />
+                  <span class="shot-caption">
+                    <strong data-i18n="mobShotDetailsTitle">Franchise Parts Sheet</strong>
+                    <span data-i18n="mobShotDetailsCap">Multi-part movies grouped newest-first with server selector and cast.</span>
+                  </span>
+                </button>
+                <button type="button" class="shot-card shot-phone" data-lightbox-src="assets/img/mobile/browse.png" data-lightbox-title-key="mobShotBrowseTitle" data-lightbox-caption-key="mobShotBrowseCap">
+                  <img src="assets/img/mobile/browse.png" alt="MoStream Android Mobile Pro Browse Cockpit showing 6,831 titles and filter capsules" width="640" height="1428" loading="lazy" />
+                  <span class="shot-caption">
+                    <strong data-i18n="mobShotBrowseTitle">Pro Browse Cockpit</strong>
+                    <span data-i18n="mobShotBrowseCap">Instant filtering across 6,831+ titles by year, rating, topic &amp; format.</span>
+                  </span>
+                </button>
+                <button type="button" class="shot-card shot-phone" data-lightbox-src="assets/img/mobile/search.png" data-lightbox-title-key="mobShotSearchTitle" data-lightbox-caption-key="mobShotSearchCap">
+                  <img src="assets/img/mobile/search.png" alt="MoStream Android Mobile Instant Search grid results" width="640" height="1428" loading="lazy" />
+                  <span class="shot-caption">
+                    <strong data-i18n="mobShotSearchTitle">Instant Search</strong>
+                    <span data-i18n="mobShotSearchCap">Offline-first instant search with WebP cached posters and zero flicker.</span>
+                  </span>
+                </button>
+                <button type="button" class="shot-card shot-phone" data-lightbox-src="assets/img/mobile/settings.png" data-lightbox-title-key="mobShotSettingsTitle" data-lightbox-caption-key="mobShotSettingsCap">
+                  <img src="assets/img/mobile/settings.png" alt="MoStream Android Mobile 4-Tab Settings with Profiles, Cloud Sync, and English/Arabic toggle" width="640" height="1428" loading="lazy" />
+                  <span class="shot-caption">
+                    <strong data-i18n="mobShotSettingsTitle">4-Tab Settings &amp; Sync</strong>
+                    <span data-i18n="mobShotSettingsCap">General, Playback, Storage &amp; Updates, Safety, and instant RTL/LTR switch.</span>
+                  </span>
+                </button>
+              </div>
+
+              <ul class="capability-list" role="list">
+                <li data-i18n="mobCap1"><code>WebViewCompatPolicy</code> auto-detects Android 9 / Huawei WebView (Chromium &lt; 105), injects ES5 polyfills, prioritizes compatible providers, and auto-recovers renderer crashes up to 2×.</li>
+                <li data-i18n="mobCap2"><code>onTrimMemory</code> eviction + 40 MB bitmap RAM cap on Android ≤ 10 cut verified Home RAM by 45% (206 MB → 114 MB) on physical Huawei hardware.</li>
+                <li data-i18n="mobCap3">3-bucket native WebP artwork cache (~50% storage savings) + compressed <code>.jgz</code> boot/full catalog with 24-hour delta refresh and zero background drain.</li>
+                <li data-i18n="mobCap4">In-app private-repo APK updater with SHA-256 + <code>PK</code> header verification, <code>FileProvider</code> install flow, and salted PBKDF2 <code>GuardianPin</code>.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- CLOUD WORKER PANEL -->
+          <div role="tabpanel" id="panel-worker" aria-labelledby="tab-worker" class="platform-panel" hidden="until-found">
+            <div class="panel-stage">
+              <div class="panel-meta-row">
+                <div>
+                  <h3 class="panel-title" data-i18n="wkTitle">Cloudflare Workers + D1 Edge Sync &amp; Proxy</h3>
+                  <p class="panel-summary" data-i18n="wkSummary">
+                    Zero-cost serverless edge backend synchronizing Continue Watching, per-episode TV progress, My List, preferred servers, and portable preferences across all 3 platforms—plus 6-digit AES-256-GCM Smart TV pairing, SubSource ZIP subtitle extraction, and authenticated private-repo OTA release proxying.
+                  </p>
+                </div>
+                <dl class="spec-pills">
+                  <div><dt data-i18n="specDatabase">Database</dt><dd class="mono-num">D1 (10 tables)</dd></div>
+                  <div><dt data-i18n="specCrypto">Crypto</dt><dd class="mono-num">PBKDF2 + GCM</dd></div>
+                  <div><dt data-i18n="specTests">Tests</dt><dd class="mono-num">21 Worker Tests</dd></div>
+                </dl>
+              </div>
+
+              <div class="worker-console">
+                <div class="worker-endpoints">
+                  <h4 data-i18n="wkRoutesTitle">Edge API Surface</h4>
+                  <ul class="route-list" role="list">
+                    <li><span class="http-verb verb-post">POST</span><code>/v1/auth/register · /login · /logout</code><span class="route-note" data-i18n="wkRoute1">PBKDF2-SHA256 (100k iter) + allowlist</span></li>
+                    <li><span class="http-verb verb-get">GET</span><code>/v1/auth/devices · DELETE /:id</code><span class="route-note" data-i18n="wkRoute2">SHA-256 hashed bearer tokens &amp; instant revoke</span></li>
+                    <li><span class="http-verb verb-post">POST</span><code>/v1/auth/pair/start · /approve · /poll</code><span class="route-note" data-i18n="wkRoute3">300s 6-digit TV code, AES-256-GCM handoff</span></li>
+                    <li><span class="http-verb verb-post">SYNC</span><code>/v1/sync/pull · /v1/sync/push</code><span class="route-note" data-i18n="wkRoute4">Monotonic seq delta log, LWW &amp; watermarks</span></li>
+                    <li><span class="http-verb verb-get">GET</span><code>/v1/subtitles/subsource/search · /download</code><span class="route-note" data-i18n="wkRoute5">Authenticated backup search + server-side ZIP extract</span></li>
+                    <li><span class="http-verb verb-get">GET</span><code>/v1/updates/releases · /assets/:id</code><span class="route-note" data-i18n="wkRoute6">Private GitHub Releases OTA proxy (zero client PATs)</span></li>
+                  </ul>
+                </div>
+
+                <div class="worker-guarantees">
+                  <h4 data-i18n="wkGuaranteesTitle">Merge &amp; Security Guarantees</h4>
+                  <ul class="capability-list compact-list" role="list">
+                    <li data-i18n="wkCap1"><strong>&lt; 5s Clobber Guard:</strong> Opening a title briefly on another device never overwrites deep playback progress; resuming rewinds 5s for context and auto-advances past 95%.</li>
+                    <li data-i18n="wkCap2"><strong>History Clear Watermarks:</strong> Clearing watch history stamps <code>profile_watermarks.history_cleared_at</code> so offline devices syncing later never resurrect deleted entries.</li>
+                    <li data-i18n="wkCap3"><strong>Per-Episode Map Union:</strong> Watching S02E04 on TV and S02E05 on Mobile merges cleanly without dropping either episode's timestamp.</li>
+                    <li data-i18n="wkCap4"><strong>Zero Exposed Credentials:</strong> GitHub PATs, pairing secrets, and SubSource keys live strictly in Wrangler Secrets—never inside client binaries or git history.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SYSTEM ARCHITECTURE & FAILOVER SIMULATOR -->
+    <section class="section-band arch-band" id="architecture">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <h2 data-i18n="archTitle">System Architecture &amp; Live Failover Flow</h2>
+            <p class="section-lead" data-i18n="archLead">
+              Every app draws from one canonical catalog core, synchronizes through Cloudflare Edge, and plays streams through an intelligent fastest-first 4-provider mesh with forward-only sub-server skipping.
+            </p>
+          </div>
+        </div>
+
+        <div class="arch-layout">
+          <!-- Visual Architecture Topology -->
+          <div class="arch-diagram-panel">
+            <div class="arch-diagram-head">
+              <h3 data-i18n="topoTitle">Cross-Platform Data &amp; Sync Topology</h3>
+              <span class="mono-tag">packages/shared-core → 3 Clients ↔ Edge D1</span>
+            </div>
+            <div class="topo-columns">
+              <div class="topo-col">
+                <h4 class="topo-col-title" data-i18n="topoClients">Hardware-Tuned Clients</h4>
+                <div class="topo-node node-tv">
+                  <strong>Samsung Smart TV</strong>
+                  <span>Tizen Vanilla JS · 1080p D-Pad</span>
+                </div>
+                <div class="topo-node node-pc">
+                  <strong>Windows Desktop PC</strong>
+                  <span>Rust Tauri v2 · WebView2 · Trailer PiP</span>
+                </div>
+                <div class="topo-node node-mob">
+                  <strong>Android Mobile</strong>
+                  <span>Kotlin Compose · Media3 · Android 9–16</span>
+                </div>
+              </div>
+
+              <div class="topo-connector" aria-hidden="true">
+                <svg viewBox="0 0 80 240" preserveAspectRatio="none">
+                  <path d="M0 40 C40 40 40 120 80 120" stroke="rgba(229,9,20,0.65)" stroke-width="2" fill="none"/>
+                  <path d="M0 120 L80 120" stroke="rgba(255,255,255,0.35)" stroke-width="2" fill="none"/>
+                  <path d="M0 200 C40 200 40 120 80 120" stroke="rgba(56,189,248,0.65)" stroke-width="2" fill="none"/>
+                </svg>
+              </div>
+
+              <div class="topo-col topo-col-center">
+                <h4 class="topo-col-title" data-i18n="topoEdge">Cloudflare Edge &amp; Core</h4>
+                <div class="topo-node node-edge">
+                  <strong>services/sync-worker</strong>
+                  <span data-i18n="topoWorkerDesc">PBKDF2 Auth · 6-Digit AES-GCM Pair · Delta LWW · SubSource &amp; OTA Proxy</span>
+                </div>
+                <div class="topo-node node-d1">
+                  <strong>Cloudflare D1 SQLite</strong>
+                  <span data-i18n="topoD1Desc">10 Tables · Monotonic seq · Tombstones · Watermarks</span>
+                </div>
+                <div class="topo-node node-core">
+                  <strong>packages/shared-core</strong>
+                  <span data-i18n="topoCoreDesc">7,451 Titles · Movie Collections · ContentShield · FilterEngine</span>
+                </div>
+              </div>
+
+              <div class="topo-connector" aria-hidden="true">
+                <svg viewBox="0 0 80 240" preserveAspectRatio="none">
+                  <path d="M0 120 C40 120 40 40 80 40" stroke="rgba(251,191,36,0.55)" stroke-width="2" fill="none"/>
+                  <path d="M0 120 L80 120" stroke="rgba(74,222,128,0.55)" stroke-width="2" fill="none"/>
+                  <path d="M0 120 C40 120 40 200 80 200" stroke="rgba(229,9,20,0.65)" stroke-width="2" fill="none"/>
+                </svg>
+              </div>
+
+              <div class="topo-col">
+                <h4 class="topo-col-title" data-i18n="topoExternal">Media &amp; Metadata Mesh</h4>
+                <div class="topo-node node-ext">
+                  <strong>TMDB Live API</strong>
+                  <span data-i18n="topoTmdbDesc">24h Delta Refresh · Cast · Air Dates</span>
+                </div>
+                <div class="topo-node node-ext">
+                  <strong>Subtitle Pipeline</strong>
+                  <span>Wyzie → SubDL → SubSource</span>
+                </div>
+                <div class="topo-node node-ext">
+                  <strong>4-Provider Mesh</strong>
+                  <span>CineSrc · VidEasy · VidFast · VidCore</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Failover Simulator -->
+          <div class="failover-panel">
+            <div class="failover-head">
+              <div>
+                <h3 data-i18n="simTitle">Interactive Failover &amp; Sub-Server Skip</h3>
+                <p class="failover-sub" data-i18n="simSub">
+                  Test how MoStream probes latency, freezes the timeline until real frames render, and skips slow sub-servers forward-only without relooping.
+                </p>
+              </div>
+              <div class="sim-controls">
+                <button type="button" class="btn-sim btn-sim-skip" id="sim-skip-btn" data-i18n="simSkipBtn">Skip Slow Sub-Server</button>
+                <button type="button" class="btn-sim" id="sim-legacy-btn" aria-pressed="false" data-i18n="simLegacyBtn">Android 9 Mode: Off</button>
+                <button type="button" class="btn-sim" id="sim-reset-btn" data-i18n="simResetBtn">Reset Probe</button>
+              </div>
+            </div>
+
+            <div class="provider-list" id="sim-providers" aria-live="polite"></div>
+
+            <div class="sim-status-bar">
+              <div class="sim-telemetry">
+                <span class="sim-badge" id="sim-timeline-badge" data-i18n="simTimelineFrozen">Timeline Frozen at 00:00 (awaiting video)</span>
+                <span class="sim-note" id="sim-status-text"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE ENGINEERING STRENGTHS (EDITORIAL ASYMMETRIC LAYOUT — NO REPETITIVE ICON CARD GRID) -->
+    <section class="section-band strengths-band" id="engineering">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <h2 data-i18n="strengthsTitle">Engineering Decisions That Set MoStream Apart</h2>
+            <p class="section-lead" data-i18n="strengthsLead">
+              Every architectural feature solved a real production failure observed on actual living-room TVs, mid-range Android 9 phones, and Windows laptops.
+            </p>
+          </div>
+        </div>
+
+        <ol class="strengths-ledger">
+          <li class="ledger-row">
+            <div class="ledger-lead">
+              <h3 data-i18n="str1Title">Smart 4-Provider Playback &amp; 8-Scenario Diagnostics</h3>
+              <span class="ledger-tag">CineSrc · VidEasy · VidFast · VidCore</span>
+            </div>
+            <p class="ledger-body" data-i18n="str1Body">
+              Probes latency across all 4 providers, runs a natural per-provider sub-server sweep across 50+ mirrors with hedged dual-race startup on Desktop &amp; Mobile, freezes the timeline until confirmed playback, and translates DNS blocks, timeouts, or offline embeds into human-readable bilingual recovery diagnostics.
+            </p>
+          </li>
+
+          <li class="ledger-row">
+            <div class="ledger-lead">
+              <h3 data-i18n="str2Title">Android 9 &amp; Huawei EMUI WebView Hardening</h3>
+              <span class="ledger-tag">WebViewCompatPolicy · −45% RAM</span>
+            </div>
+            <p class="ledger-body" data-i18n="str2Body">
+              Automatically detects legacy OEM engines (<code>com.huawei.webview</code> / Chromium &lt; 105), promotes ES2020-safe providers first, injects lightweight ES5 polyfills (<code>Object.hasOwn</code>, <code>Array/String.prototype.at</code>), recovers renderer crashes up to 2× in <code>onRenderProcessGone</code>, and trims Home RAM from 206 MB down to 114 MB.
+            </p>
+          </li>
+
+          <li class="ledger-row">
+            <div class="ledger-lead">
+              <h3 data-i18n="str3Title">3-Bucket WebP &amp; Permanent Pinned Artwork Cache</h3>
+              <span class="ledger-tag">Top 250 · 2026+ · WebP −50%</span>
+            </div>
+            <p class="ledger-body" data-i18n="str3Body">
+              Eliminates repetitive cover redownloads without bloating storage: permanently pins posters for Top 250 classics, 2026+ releases, Trending, My List, and watched titles, isolates large <code>w780</code> backdrops into a capped bucket, compresses Android images to WebP, and exposes a live storage meter in Settings.
+            </p>
+          </li>
+
+          <li class="ledger-row">
+            <div class="ledger-lead">
+              <h3 data-i18n="str4Title">Wyzie-First Bilingual Subtitles &amp; Live Dialogue Sync</h3>
+              <span class="ledger-tag">Wyzie → SubDL → SubSource</span>
+            </div>
+            <p class="ledger-body" data-i18n="str4Body">
+              Prioritizes Wyzie and SubDL with an authenticated Worker-proxied SubSource backup (automatic ZIP extraction), paired with one-press Auto-Sync to Dialogue, ±0.5s / ±1.0s offset steppers, custom <code>.SRT/.VTT</code> loading, and full RTL Arabic rendering across all 3 screens.
+            </p>
+          </li>
+
+          <li class="ledger-row">
+            <div class="ledger-lead">
+              <h3 data-i18n="str5Title">Defense-in-Depth Security &amp; Private-Repo SHA-256 OTA</h3>
+              <span class="ledger-tag">RedirectGuard · ContentShield · FIPS 180-4</span>
+            </div>
+            <p class="ledger-body" data-i18n="str5Body">
+              Blocks popups and off-origin escapes in Rust (<code>navigation_policy.rs</code>), Android (<code>RedirectGuard</code>), and TV (<code>AdShield</code>); isolates Kids profiles behind salted PBKDF2 <code>GuardianPin</code>; and delivers in-app private-repo updates verified against <code>SHA256SUMS.txt</code> and binary magic headers before launch.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- VERIFICATION & QUALITY TABLE -->
+    <section class="section-band verify-band" id="verification">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <h2 data-i18n="verifyTitle">Verified Across Every Build &amp; Device</h2>
+            <p class="section-lead" data-i18n="verifyLead">
+              Release <code>v2.4.4</code> shipped with green GitHub Actions pipelines, zero secret leaks across all 40 changed files, and live end-to-end verification on Chromium 1080p and physical Android 9 hardware.
+            </p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="verify-table">
+            <caption class="visually-hidden" data-i18n="verifyTableCaption">Automated verification suites for MoStream v2.4.4</caption>
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="colSuite">Suite / Surface</th>
+                <th scope="col" data-i18n="colRunner">Framework &amp; Target</th>
+                <th scope="col" data-i18n="colResult">Passing</th>
+                <th scope="col" data-i18n="colCoverage">What It Guards</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" data-i18n="rowTv">Samsung Smart TV</th>
+                <td><code>Vitest</code> · 55 files + <code>e2e v0.26.1</code></td>
+                <td class="mono-num status-pass">702 + 6 E2E</td>
+                <td data-i18n="rowTvDesc">Failover cascade, 2D D-pad focus, FilterEngine, and &lt; 2,500 KB Tizen unpacked <code>.wgt</code> budget</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="rowDesktop">Windows Desktop PC</th>
+                <td><code>Vitest</code> (58 files) · <code>Cargo</code> · <code>e2e v0.26.1</code></td>
+                <td class="mono-num status-pass">692 + 19 + 3 E2E</td>
+                <td data-i18n="rowDesktopDesc">Trailer PiP, Movie Collections, Rust origin allowlist, FIPS 180-4 SHA-256 updater, subtitle sync</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="rowMobile">Android Mobile</th>
+                <td><code>Gradle JUnit</code> · <code>Lint</code> · <code>@e2e-dev/mobile</code></td>
+                <td class="mono-num status-pass">151 + 4 Live E2E</td>
+                <td data-i18n="rowMobileDesc"><code>WebViewCompatPolicy</code>, <code>StreamDiagnostics</code>, <code>CloudSyncPolicy</code>, <code>AppUpdatePolicy</code>, live Android 9 playback</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="rowWorker">Cloudflare Sync Worker</th>
+                <td><code>@cloudflare/vitest-plugin</code> · 6 files</td>
+                <td class="mono-num status-pass">21 / 21</td>
+                <td data-i18n="rowWorkerDesc">PBKDF2 auth, AES-256-GCM TV pairing, monotonic LWW merge, watermarks, SubSource &amp; OTA proxy</td>
+              </tr>
+              <tr>
+                <th scope="row" data-i18n="rowSupply">Supply Chain &amp; Secrets</th>
+                <td>Automated <code>.env</code> scan + <code>SHA256SUMS.txt</code></td>
+                <td class="mono-num status-pass" data-i18n="rowSupplyPass">0 Leaks</td>
+                <td data-i18n="rowSupplyDesc">Zero API keys or live Worker URLs in git history; every release binary verified by SHA-256 digest</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/img/brand-mark.png" alt="" class="brand-mark-sm" width="28" height="24" />
+        <div>
+          <strong class="footer-name">MoStream <span class="mono-num">v2.4.4</span></strong>
+          <p class="footer-copy" data-i18n="footerCopy">Designed &amp; engineered by Mohamed Reda — Cross-Platform Portfolio Showcase.</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/Mohamedredaaa" target="_blank" rel="noopener noreferrer" data-i18n="footerGithub">GitHub Profile</a>
+        <a href="#platforms" data-i18n="footerPlatforms">Platforms</a>
+        <a href="#architecture" data-i18n="footerArch">Architecture</a>
+        <a href="#top" data-i18n="footerTop">Back to Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- NATIVE ACCESSIBLE SCREENSHOT LIGHTBOX DIALOG -->
+  <dialog id="lightbox-dialog" class="lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-shell">
+      <div class="lightbox-bar">
+        <h1 id="lightbox-title" class="lightbox-title">Screenshot Preview</h1>
+        <div class="lightbox-controls">
+          <button type="button" class="lightbox-nav-btn" id="lightbox-prev" aria-label="Previous screenshot">
+            <svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          </button>
+          <span class="lightbox-counter mono-num" id="lightbox-counter">1 / 1</span>
+          <button type="button" class="lightbox-nav-btn" id="lightbox-next" aria-label="Next screenshot">
+            <svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          </button>
+          <form method="dialog">
+            <button type="submit" class="lightbox-close-btn" id="lightbox-close" autofocus aria-label="Close preview">
+              <svg class="icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
