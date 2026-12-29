@@ -5,23 +5,22 @@
     en: {
       pageTitle: 'MoStream — Watch Everywhere',
       skipToContent: 'Skip to main content',
+      navDemo: 'Try Demo',
       navShowcase: 'Highlights',
-      navPlatforms: 'Apps',
-      navArchitecture: 'How It Works',
-      navEngineering: 'Features',
-      navVerification: 'Quality',
-      headerCta: 'Explore Apps',
+      navFeatures: 'Why MoStream',
+      navQuality: 'Quality',
+      headerCta: 'Try Demo',
       heroTitle: 'Watch everywhere. Built for every screen.',
       heroLead:
         'One fast streaming app for Samsung TV, Windows, and Android. Start on any device and pick up right where you left off.',
-      heroPrimaryCta: 'Explore the Apps',
-      heroSecondaryCta: 'See How It Works',
-      proofTestsLabel: 'Platforms',
-      proofTestsSub: 'TV · PC · Phone',
-      proofBinariesLabel: 'App Size',
+      heroPrimaryCta: 'Scroll the Apps',
+      heroSecondaryCta: 'Why MoStream',
+      proofPlatformsLabel: 'Platforms',
+      proofPlatformsSub: 'TV · PC · Phone',
+      proofSizeLabel: 'App Size',
       proofCatalogLabel: 'Ready Offline',
       proofCatalogSub: 'titles',
-      proofReleaseLabel: 'Tests Passing',
+      proofTestsLabel: 'Tests Passing',
       inspectFull: 'View full screen',
       heroBannerTitle: 'MoStream on TV, PC, and Phone',
       heroBannerCaption:
@@ -29,6 +28,20 @@
       capTv: 'Samsung Smart TV',
       capPc: 'Windows Desktop',
       capMob: 'Android Mobile',
+
+      demoTitle: 'Scroll through the real apps.',
+      demoLead: 'Pick a device, then swipe or scroll inside the frame to explore MoStream’s real screens.',
+      demoScrollHint: 'Scroll or swipe →',
+      tabTv: 'Smart TV',
+      tabDesktop: 'Windows PC',
+      tabMobile: 'Android',
+
+      tvTitle: 'Samsung Smart TV',
+      tvSummary: 'Fast on Samsung TVs, built for your remote, with instant 1080p browsing.',
+      pcTitle: 'Windows Desktop',
+      pcSummary: 'Lightweight Windows app with a floating trailer player and instant Ctrl+K search.',
+      mobTitle: 'Android Mobile',
+      mobSummary: 'Ultra-light Android app under 3.5 MB with smooth scrolling and offline covers.',
 
       promoTitle: 'One experience. Every screen.',
       promoLead: 'Made to feel fast and familiar on your TV, laptop, and phone.',
@@ -41,101 +54,32 @@
       promoMobTitle: 'Cinema in your pocket.',
       promoMobCap: 'Lightweight and smooth on every phone — even Android 9.',
 
-      platformsTitle: 'Choose your screen.',
-      platformsLead: 'Every app is built natively for its device — fast, light, and clutter-free.',
-      tabTv: 'Smart TV',
-      tabDesktop: 'Windows PC',
-      tabMobile: 'Android',
-      tabWorker: 'Cloud Sync',
-      specVersion: 'Version',
-      specArtifact: 'Size',
-      specTests: 'Tests',
-      specDatabase: 'Sync',
-      specCrypto: 'Security',
-
-      tvTitle: 'Samsung Smart TV',
-      tvSummary:
-        'Built specifically for Samsung TVs and remotes. Opens instantly, stays ultra-light on memory, and brings smooth 1080p browsing to the living room.',
-      tvShotHudTitle: 'All-in-One Player Menu',
-      tvShotHudCap: 'Pick servers, sync Arabic subtitles, and fit the screen without leaving the video.',
-      tvShotDetailsTitle: 'Movie Series Grouped Together',
-      tvShotDetailsCap: 'Multi-part movies appear together, newest first — just like TV seasons.',
-      tvShotHomeTitle: 'Clean Living-Room Home',
-      tvShotHomeCap: 'Instant start with color-button shortcuts and one-click Arabic mode.',
-      tvShotSearchTitle: 'Find Anything Fast',
-      tvShotSearchCap: 'Filter by year, rating, genre, country, or anime in seconds.',
-      tvCap1: 'Opens in a blink on any Samsung TV — only 1.05 MB total.',
-      tvCap2: 'Smooth remote navigation with quick color-key shortcuts.',
-      tvCap3: 'Link your TV with a 6-digit code — no typing passwords on a remote.',
-      tvCap4: 'Clear badges for upcoming episodes so you always know what is out.',
-
-      pcTitle: 'Windows Desktop',
-      pcSummary:
-        'A lightweight native Windows app with a floating trailer player, instant Ctrl+K search, and built-in automatic updates.',
-      pcShotPipTitle: 'Floating Trailer Player',
-      pcShotPipCap: 'Keep watching trailers in the corner while you explore more movies.',
-      pcShotHudTitle: 'Smart Servers & Subtitles',
-      pcShotHudCap: 'Auto-picks the fastest server, skips slow ones, and loads custom subtitles.',
-      pcShotDetailsTitle: 'Trailers, Cast & Seasons',
-      pcShotDetailsCap: 'Browse every trailer and switch cleanly between seasons.',
-      pcShotSearchTitle: 'Instant Search (Ctrl+K)',
-      pcShotSearchCap: 'Search thousands of movies and shows with zero delay.',
-      pcCap1: 'Watch trailers in a floating mini-window while browsing.',
-      pcCap2: 'Blocks popups and unwanted redirects automatically.',
-      pcCap3: 'Full keyboard shortcuts (F11 fullscreen, Ctrl+K search) and fast poster caching.',
-      pcCap4: 'Updates right inside the app with automatic safety checks.',
-
-      mobTitle: 'Android Mobile',
-      mobSummary:
-        'Fast, native Android app under 3.5 MB. Designed for smooth scrolling, offline posters, Arabic & English support, and rock-solid stability even on older phones.',
-      mobShotHomeTitle: 'Home & Top 10',
-      mobShotHomeCap: 'Trending picks, franchise badges, and Continue Watching.',
-      mobShotDetailsTitle: 'Full Movie Collections',
-      mobShotDetailsCap: 'All movie parts together, newest first, with cast and trailers.',
-      mobShotBrowseTitle: 'Smart Browse',
-      mobShotBrowseCap: 'Explore 6,800+ titles by genre, year, rating, and anime.',
-      mobShotSearchTitle: 'Instant Search',
-      mobShotSearchCap: 'Fast results with crisp covers and zero scroll flicker.',
-      mobCap1: 'Runs smoothly even on older Android 9 phones with 45% less memory.',
-      mobCap2: 'Saves covers offline so pages load instantly without wasting data.',
-      mobCap3: 'Full Arabic (RTL) and English (LTR) experience everywhere.',
-      mobCap4: 'One-tap in-app updates plus PIN-protected Kids profile.',
-
-      wkTitle: 'Cloud Sync',
-      wkSummary:
-        'Keeps your Continue Watching, My List, and preferences in sync across TV, PC, and Phone — privately and at zero monthly cost.',
-      wkRoutesTitle: 'What Stays Synced',
-      wkRoute1: 'Private account sign-in protected with strong encryption',
-      wkRoute2: 'View signed-in devices and remove any device anytime',
-      wkRoute3: 'Link your Samsung TV in seconds with a 6-digit code',
-      wkRoute4: 'Exact watch time, episode progress, and My List everywhere',
-      wkRoute5: 'Backup Arabic & English subtitles delivered fast',
-      wkRoute6: 'Direct in-app updates across Mobile, PC, and TV',
-      wkGuaranteesTitle: 'Smart Sync Rules',
-      wkCap1: '<strong>Never loses your place:</strong> Resumes 5 seconds earlier for context and moves to the next episode automatically.',
-      wkCap2: '<strong>Clean history everywhere:</strong> Clearing watch history removes it across all your devices.',
-      wkCap3: '<strong>Per-episode memory:</strong> Watch one episode on TV and the next on your phone seamlessly.',
-      wkCap4: '<strong>Private by design:</strong> Built strictly for your personal account with zero third-party tracking.',
-
-      archTitle: 'Fast servers. Zero waiting.',
-      archLead:
-        'MoStream picks the fastest server automatically—and lets you skip a slow one with a single click.',
-      topoTitle: 'How Everything Connects',
-      topoClients: 'Your Devices',
-      topoEdge: 'MoStream Cloud',
-      topoExternal: 'Movies & Playback',
-      topoWorkerDesc: 'Syncs watch progress, My List, TV pairing & app updates',
-      topoD1Desc: 'Fast edge storage keeping every device up to date',
-      topoCoreDesc: '7,451 titles, movie collections & Kids safety rules',
-      topoTmdbDesc: 'Daily new releases, cast & episode dates',
-      topoSubTitle: 'Subtitles',
-      topoSubDesc: 'Instant Arabic & English with live sync',
-      topoMeshTitle: '4 Smart Servers',
-      topoMeshDesc: 'Server 1 · Server 2 · Server 3 · Server 4',
+      strengthsTitle: 'Built to just work.',
+      strengthsLead: 'Every detail is tuned for speed, clarity, and effortless watching.',
+      str1Title: 'Instant Server Switching',
+      str1Tag: 'Server 1 · Server 2 · Server 3 · Server 4',
+      str1Body:
+        'Picks the fastest server automatically, lets you skip slow ones with one click, and pauses the video timer until playback actually starts.',
+      str2Title: 'Start on TV. Resume on Phone.',
+      str2Tag: 'Instant Sync · 6-Digit TV Link',
+      str2Body:
+        'Continue Watching, My List, and episode progress stay synced privately across TV, Windows, and Android — link your TV in seconds with a 6-digit code.',
+      str3Title: 'Movie Collections & Floating Trailers',
+      str3Tag: 'All Parts Together · Desktop PiP',
+      str3Body:
+        'Multi-part movies are grouped newest-first just like TV seasons, and Windows Desktop lets you keep watching trailers in a floating mini-window while browsing.',
+      str4Title: 'Smooth on Older Phones',
+      str4Tag: 'Android 9 – 16 · 45% Less RAM',
+      str4Body:
+        'Adapts automatically to older Android 9 devices, caches posters offline for instant scrolling, and recovers quietly if a player ever stumbles.',
+      str5Title: 'Arabic Subtitles & Family Safety',
+      str5Tag: 'Arabic & EN · Popup Shield · Kids PIN',
+      str5Body:
+        'Loads Arabic and English subtitles automatically with one-tap sync, blocks ads and popups across every screen, and locks Kids mode behind a PIN.',
 
       simTitle: 'Try the Server Switcher',
       simSub:
-        'Click Skip to see how MoStream moves forward to the next server without restarting—while keeping the video timer frozen until playback starts.',
+        'Click Skip to jump forward to the next server without restarting—while the timer stays paused until video plays.',
       simSkipBtn: 'Skip Slow Server',
       simResetBtn: 'Reset',
       simLegacyOff: 'Android 9 Mode: Off',
@@ -148,71 +92,42 @@
       simNoteSkipped: 'Skipped forward to {provider} ({mirror}) — never loops back.',
       simNoteExhausted: 'Checked every server once and shows a clear reason if your network is blocking the stream.',
 
-      strengthsTitle: 'Built to just work.',
-      strengthsLead: 'Every detail is tuned for speed, clarity, and effortless watching.',
-      str1Title: 'Instant Server Switching',
-      str1Tag: 'Server 1 · Server 2 · Server 3 · Server 4',
-      str1Body:
-        'Tests speed automatically, skips slow servers forward with one click, pauses the timer until video actually plays, and explains any issue in plain language.',
-      str2Title: 'Smooth on Older Phones',
-      str2Body:
-        'Automatically adapts to older Android 9 devices, uses 45% less RAM, and recovers quietly if the video player ever stumbles.',
-      str3Title: 'Offline Poster Cache',
-      str3Body:
-        'Keeps posters saved on your device so browsing feels instant without redownloading covers or filling up your storage.',
-      str4Title: 'Effortless Arabic & English Subtitles',
-      str4Body:
-        'Loads Arabic and English subtitles automatically with one-tap timing sync, adjustable text size, and custom subtitle files.',
-      str5Title: 'Safe for the Whole Family',
-      str5Body:
-        'Blocks ads and popups, protects Kids mode with a PIN, and verifies every app update before installing.',
-
       verifyTitle: 'Tested on every platform.',
       verifyLead: 'Every release is verified automatically across TV, Windows, Android, and Cloud Sync.',
-      verifyTableCaption: 'MoStream quality verification summary',
-      colSuite: 'Platform',
-      colRunner: 'Built With',
-      colResult: 'Verified',
-      colCoverage: 'Key Checks',
+      testsWord: 'tests',
       rowTv: 'Samsung Smart TV',
-      rowTvDesc: 'Remote navigation, server switching, filters, and ultra-light 1.05 MB TV package',
+      rowTvDesc: 'Remote navigation, server switching, filters, and instant startup.',
       rowDesktop: 'Windows Desktop',
-      rowDesktopDesc: 'Floating trailer player, movie collections, popup blocking, and verified updates',
+      rowDesktopDesc: 'Floating trailer player, movie collections, popup blocking, and auto updates.',
       rowMobile: 'Android Mobile',
-      rowMobileDesc: 'Smooth scrolling, offline covers, cloud sync, and live Android 9 playback',
+      rowMobileDesc: 'Smooth scrolling, offline covers, cloud sync, and live Android 9 playback.',
       rowWorker: 'Cloud Sync',
-      rowWorkerDesc: 'Private sign-in, 6-digit TV pairing, progress sync, and update delivery',
-      rowSupply: 'Privacy & Security',
-      rowSupplyPass: '100% Clean',
-      rowSupplyDesc: 'Zero exposed keys, strict popup blocking, and verified release files',
+      rowWorkerDesc: 'Private sign-in, 6-digit TV pairing, progress sync, and secure updates.',
 
       footerCopy: 'Built by Mohamed Reda — MoStream Showcase.',
       footerGithub: 'GitHub',
-      footerPlatforms: 'Apps',
-      footerArch: 'How It Works',
       footerTop: 'Back to Top',
     },
 
     ar: {
       pageTitle: 'MoStream — شاهد على كل شاشاتك',
       skipToContent: 'الانتقال إلى المحتوى الرئيسي',
+      navDemo: 'جرّب التطبيق',
       navShowcase: 'العرض',
-      navPlatforms: 'التطبيقات',
-      navArchitecture: 'كيف يعمل',
-      navEngineering: 'المميزات',
-      navVerification: 'الجودة',
-      headerCta: 'استكشف التطبيقات',
+      navFeatures: 'ليه MoStream',
+      navQuality: 'الجودة',
+      headerCta: 'جرّب التطبيق',
       heroTitle: 'شاهد في كل مكان. مصمم لكل شاشة.',
       heroLead:
         'تطبيق واحد سريع لتلفزيون سامسونج وويندوز وأندرويد. ابدأ المشاهدة على أي جهاز وكمل من نفس الثانية على جهازك التاني.',
-      heroPrimaryCta: 'استكشف التطبيقات',
-      heroSecondaryCta: 'شاهد كيف يعمل',
-      proofTestsLabel: 'المنصات',
-      proofTestsSub: 'تلفزيون · كمبيوتر · موبايل',
-      proofBinariesLabel: 'حجم التطبيق',
+      heroPrimaryCta: 'تصفح التطبيقات',
+      heroSecondaryCta: 'ليه MoStream',
+      proofPlatformsLabel: 'المنصات',
+      proofPlatformsSub: 'تلفزيون · كمبيوتر · موبايل',
+      proofSizeLabel: 'حجم التطبيق',
       proofCatalogLabel: 'متاح أوفلاين',
       proofCatalogSub: 'فيلم ومسلسل',
-      proofReleaseLabel: 'اختبار ناجح',
+      proofTestsLabel: 'اختبار ناجح',
       inspectFull: 'عرض بالحجم الكامل',
       heroBannerTitle: 'MoStream على التلفزيون والكمبيوتر والموبايل',
       heroBannerCaption:
@@ -220,6 +135,20 @@
       capTv: 'تلفزيون سامسونج',
       capPc: 'ويندوز Desktop',
       capMob: 'موبايل أندرويد',
+
+      demoTitle: 'اسكرول وشوف التطبيقات بنفسك.',
+      demoLead: 'اختار الجهاز واسحب أو اسكرول جوا الشاشة عشان تتصفح واجهات MoStream الحقيقية.',
+      demoScrollHint: '← اسحب أو اسكرول',
+      tabTv: 'التلفزيون',
+      tabDesktop: 'ويندوز',
+      tabMobile: 'أندرويد',
+
+      tvTitle: 'تلفزيون سامسونج الذكي',
+      tvSummary: 'سريع على تلفزيونات سامسونج ومصمم خصيصاً للريموت بدقة 1080p.',
+      pcTitle: 'تطبيق ويندوز',
+      pcSummary: 'تطبيق خفيف فيه مشغل تريلر عائم وبحث لحظي بـ Ctrl+K.',
+      mobTitle: 'تطبيق أندرويد',
+      mobSummary: 'حجم أقل من 3.5 MB مع سكرول سلس وغلافات محفوظة أوفلاين.',
 
       promoTitle: 'تجربة واحدة. على كل شاشة.',
       promoLead: 'مصمم ليكون سريعاً وبسيطاً على التلفزيون واللابتوب والموبايل.',
@@ -232,97 +161,28 @@
       promoMobTitle: 'السينما في جيبك.',
       promoMobCap: 'خفيف وسلس على كل الموبايلات — حتى أجهزة أندرويد 9.',
 
-      platformsTitle: 'اختر شاشتك.',
-      platformsLead: 'كل تطبيق مبني مخصوص لجهازه — سريع، خفيف، وبدون أي تعقيد.',
-      tabTv: 'التلفزيون',
-      tabDesktop: 'ويندوز',
-      tabMobile: 'أندرويد',
-      tabWorker: 'المزامنة السحابية',
-      specVersion: 'الإصدار',
-      specArtifact: 'الحجم',
-      specTests: 'الاختبارات',
-      specDatabase: 'المزامنة',
-      specCrypto: 'الأمان',
-
-      tvTitle: 'تلفزيون سامسونج الذكي',
-      tvSummary:
-        'مصمم خصيصاً لتلفزيونات سامسونج والريموت. يفتح فوراً، خفيف جداً على الجهاز، ويعرض المكتبة بسلاسة بدقة 1080p.',
-      tvShotHudTitle: 'قائمة تشغيل شاملة',
-      tvShotHudCap: 'بدّل السيرفرات واضبط الترجمة العربية ومقاس الشاشة من مكان واحد.',
-      tvShotDetailsTitle: 'سلاسل الأفلام مجمّعة',
-      tvShotDetailsCap: 'كل أجزاء الفيلم مع بعض من الأحدث للأقدم زي حلقات المسلسل.',
-      tvShotHomeTitle: 'واجهة مريحة للريموت',
-      tvShotHomeCap: 'إقلاع فوري مع اختصارات ألوان الريموت وواجهة عربية كاملة.',
-      tvShotSearchTitle: 'اوصل لأي فيلم في ثوانٍ',
-      tvShotSearchCap: 'فلتر بالسنة والتقييم والنوع والبلد والأنمي بسهولة.',
-      tvCap1: 'يفتح في لحظة على تلفزيونات سامسونج بحجم 1.05 MB فقط.',
-      tvCap2: 'تنقّل سلس بريموت التلفزيون مع اختصارات سريعة للأقسام.',
-      tvCap3: 'اربط التلفزيون بكود من 6 أرقام — من غير ما تكتب باسورد بالريموت.',
-      tvCap4: 'علامات واضحة للحلقات الجديدة والقادمة عشان تعرف إيه نزل.',
-
-      pcTitle: 'تطبيق ويندوز',
-      pcSummary:
-        'تطبيق ويندوز خفيف وسريع، فيه مشغل تريلر عائم، وبحث فوري بـ Ctrl+K، وتحديثات تلقائية من داخل التطبيق.',
-      pcShotPipTitle: 'مشغل التريلر العائم',
-      pcShotPipCap: 'شغّل الإعلان في الزاوية وكمل تصفح بقية الأفلام والمسلسلات.',
-      pcShotHudTitle: 'سيرفرات ذكية وترجمة',
-      pcShotHudCap: 'يختار أسرع سيرفر تلقائياً ويتخطى البطيء ويدعم ملفات الترجمة.',
-      pcShotDetailsTitle: 'إعلانات ومواسم منظمة',
-      pcShotDetailsCap: 'شاهد كل الإعلانات وتنقل بسهولة بين كل المواسم.',
-      pcShotSearchTitle: 'بحث لحظي (Ctrl+K)',
-      pcShotSearchCap: 'ابحث في آلاف الأفلام والمسلسلات فوراً بدون أي تأخير.',
-      pcCap1: 'شاهد التريلر في نافذة عائمة وأنت بتتصفح المكتبة.',
-      pcCap2: 'يمنع الإعلانات المنبثقة والتحويلات المزعجة تلقائياً.',
-      pcCap3: 'اختصارات كيبورد كاملة (F11 للشاشة الكاملة وCtrl+K للبحث).',
-      pcCap4: 'تحديثات مباشرة من داخل التطبيق مع فحص أمان تلقائي.',
-
-      mobTitle: 'تطبيق أندرويد',
-      mobSummary:
-        'تطبيق أندرويد أصلي بحجم أقل من 3.5 MB. تصفح سلس، غلافات محفوظة أوفلاين، دعم كامل للعربية، وثبات ممتاز حتى على الأجهزة القديمة.',
-      mobShotHomeTitle: 'الرئيسية وTop 10',
-      mobShotHomeCap: 'أهم الأعمال اليومية، شارات الأجزاء، ومتابعة المشاهدة.',
-      mobShotDetailsTitle: 'أجزاء السلسلة معاً',
-      mobShotDetailsCap: 'كل أجزاء الفيلم مرتبة من الأحدث للأقدم مع طاقم العمل.',
-      mobShotBrowseTitle: 'تصفح سريع',
-      mobShotBrowseCap: 'استكشف أكثر من 6,800 عمل بالنوع والسنة والتقييم والأنمي.',
-      mobShotSearchTitle: 'بحث فوري',
-      mobShotSearchCap: 'نتائج سريعة بغلافات واضحة وسكرول سلس.',
-      mobCap1: 'يشتغل بسلاسة حتى على أندرويد 9 مع استهلاك رام أقل بـ 45%.',
-      mobCap2: 'يحفظ الغلافات أوفلاين عشان يفتح بسرعة ويوفر الإنترنت.',
-      mobCap3: 'دعم كامل للغة العربية والإنجليزية بضغطة واحدة.',
-      mobCap4: 'تحديث فوري من داخل التطبيق وبروفايل أطفال محمي برقم سري.',
-
-      wkTitle: 'المزامنة السحابية',
-      wkSummary:
-        'تحفظ "متابعة المشاهدة" وقائمتك وإعداداتك متزامنة بين التلفزيون والكمبيوتر والموبايل — بخصوصية تامة وبدون تكلفة.',
-      wkRoutesTitle: 'إيه اللي بيتزامن؟',
-      wkRoute1: 'تسجيل دخول خاص ومشفر لحسابك فقط',
-      wkRoute2: 'تحكم كامل في الأجهزة المتصلة وإلغاء أي جهاز بضغطة',
-      wkRoute3: 'ربط التلفزيون بكود من 6 أرقام في ثوانٍ',
-      wkRoute4: 'توقيت المشاهدة بالثانية وحلقات المسلسلات وقائمتك في كل مكان',
-      wkRoute5: 'ترجمة عربية وإنجليزية احتياطية سريعة',
-      wkRoute6: 'تحديثات مباشرة لكل الأجهزة من داخل التطبيق',
-      wkGuaranteesTitle: 'مزامنة ذكية',
-      wkCap1: '<strong>مش هتضيع مكانك أبداً:</strong> يرجع 5 ثوانٍ لتذكيرك بالمشهد وينقل للحلقة التالية تلقائياً.',
-      wkCap2: '<strong>سجل نظيف في كل الأجهزة:</strong> مسح السجل يمسحه تلقائياً من كل أجهزتك.',
-      wkCap3: '<strong>حفظ لكل حلقة:</strong> شاهد حلقة على التلفزيون واللي بعدها على الموبايل بسلاسة.',
-      wkCap4: '<strong>خصوصية كاملة:</strong> حسابك الشخصي فقط بدون أي تتبع خارجي.',
-
-      archTitle: 'سيرفرات سريعة. بدون انتظار.',
-      archLead:
-        'يختار MoStream أسرع سيرفر تلقائياً — وتقدر تتخطى أي سيرفر بطيء بضغطة واحدة.',
-      topoTitle: 'كيف يتصل كل شيء معاً',
-      topoClients: 'أجهزتك',
-      topoEdge: 'سحابة MoStream',
-      topoExternal: 'المحتوى والتشغيل',
-      topoWorkerDesc: 'مزامنة المشاهدة وقائمتك وربط التلفزيون والتحديثات',
-      topoD1Desc: 'تخزين سحابي سريع يحدّث كل أجهزتك لحظياً',
-      topoCoreDesc: '7,451 عمل، سلاسل الأفلام، وحماية الأطفال',
-      topoTmdbDesc: 'أحدث الإصدارات اليومية والممثلين ومواعيد الحلقات',
-      topoSubTitle: 'الترجمة',
-      topoSubDesc: 'عربي وإنجليزي تلقائياً مع ضبط التوقيت',
-      topoMeshTitle: '4 سيرفرات ذكية',
-      topoMeshDesc: 'سيرفر 1 · سيرفر 2 · سيرفر 3 · سيرفر 4',
+      strengthsTitle: 'مصمم عشان يشتغل بسلاسة.',
+      strengthsLead: 'كل تفصيلة معمول حسابها عشان تستمتع بالمشاهدة بدون أي تعقيد.',
+      str1Title: 'تبديل فوري للسيرفرات',
+      str1Tag: 'سيرفر 1 · سيرفر 2 · سيرفر 3 · سيرفر 4',
+      str1Body:
+        'يختار الأسرع تلقائياً، ويتخطى السيرفر البطيء بضغطة واحدة، ويوقف عدّاد الوقت حتى يبدأ الفيديو فعلياً.',
+      str2Title: 'ابدأ على التلفزيون. كمل على الموبايل.',
+      str2Tag: 'مزامنة فورية · ربط بـ 6 أرقام',
+      str2Body:
+        'متابعة المشاهدة وقائمتك وتقدم الحلقات متزامنين تلقائياً بين أجهزتك — واربط التلفزيون بكود من 6 أرقام في ثوانٍ.',
+      str3Title: 'سلاسل الأفلام ومشغل التريلر العائم',
+      str3Tag: 'كل الأجزاء معاً · نافذة عائمة للكمبيوتر',
+      str3Body:
+        'أجزاء الفيلم بتتجمع مع بعض من الأحدث للأقدم زي المسلسل، وعلى ويندوز تقدر تشوف الإعلان في نافذة عائمة وأنت بتتصفح.',
+      str4Title: 'سلس على الأجهزة القديمة',
+      str4Tag: 'أندرويد 9 – 16 · رام أقل 45%',
+      str4Body:
+        'يتكيّف تلقائياً مع أجهزة أندرويد 9، يحفظ البوسترات أوفلاين لسرعة التصفح، ويعالج أي توقف للمشغّل بهدوء.',
+      str5Title: 'ترجمة عربية وأمان للعائلة',
+      str5Tag: 'عربي وإنجليزي · حظر الإعلانات · قفل للأطفال',
+      str5Body:
+        'يجلب الترجمة تلقائياً مع ضبط فوري للتوقيت بضغطة، ويمنع النوافذ المنبثقة، ويحمي بروفايل الأطفال برقم سري.',
 
       simTitle: 'جرّب تبديل السيرفرات',
       simSub:
@@ -339,133 +199,304 @@
       simNoteSkipped: 'تم التخطي للأمام إلى {provider} ({mirror}) — بدون رجوع للبداية.',
       simNoteExhausted: 'تمت تجربة كل السيرفرات مرة واحدة مع عرض سبب واضح لو في مشكلة في الشبكة.',
 
-      strengthsTitle: 'مصمم عشان يشتغل بسلاسة.',
-      strengthsLead: 'كل تفصيلة معمول حسابها عشان تستمتع بالمشاهدة بدون أي تعقيد.',
-      str1Title: 'تبديل فوري للسيرفرات',
-      str1Tag: 'سيرفر 1 · سيرفر 2 · سيرفر 3 · سيرفر 4',
-      str1Body:
-        'يختار الأسرع تلقائياً، ويتخطى السيرفر البطيء بضغطة واحدة، ويوقف عدّاد الوقت حتى يبدأ الفيديو فعلياً.',
-      str2Title: 'سلس على الأجهزة القديمة',
-      str2Body:
-        'يتكيّف تلقائياً مع أجهزة أندرويد 9، يستهلك رام أقل بنسبة 45%، ويعالج أي توقف للمشغّل بهدوء.',
-      str3Title: 'غلافات سريعة أوفلاين',
-      str3Body:
-        'يحفظ البوسترات بذكاء على جهازك عشان التصفح يكون فوري من غير استهلاك نت أو مساحة كبيرة.',
-      str4Title: 'ترجمة عربية وإنجليزية مضبوطة',
-      str4Body:
-        'يجلب الترجمة تلقائياً مع ضبط فوري للتوقيت بضغطة، وتغيير حجم الخط، ودعم ملفاتك الخاصة.',
-      str5Title: 'آمن لكل العائلة',
-      str5Body:
-        'يمنع الإعلانات المنبثقة، ويحمي بروفايل الأطفال برقم سري، ويتأكد من أمان كل تحديث قبل تثبيته.',
-
       verifyTitle: 'مُختبر على كل منصة.',
       verifyLead: 'كل إصدار يمر باختبارات آلية كاملة على التلفزيون وويندوز وأندرويد والمزامنة.',
-      verifyTableCaption: 'ملخص اختبارات الجودة لمنظومة MoStream',
-      colSuite: 'المنصة',
-      colRunner: 'التقنية',
-      colResult: 'النتيجة',
-      colCoverage: 'أبرز الفحوصات',
+      testsWord: 'اختبار',
       rowTv: 'تلفزيون سامسونج',
-      rowTvDesc: 'التنقل بالريموت، تبديل السيرفرات، الفلاتر، وحجم 1.05 MB فقط',
+      rowTvDesc: 'التنقل بالريموت، تبديل السيرفرات، الفلاتر، وإقلاع فوري.',
       rowDesktop: 'تطبيق ويندوز',
-      rowDesktopDesc: 'مشغل التريلر العائم، سلاسل الأفلام، منع النوافذ المنبثقة، والتحديث الآمن',
+      rowDesktopDesc: 'مشغل التريلر العائم، سلاسل الأفلام، منع النوافذ المنبثقة، والتحديث التلقائي.',
       rowMobile: 'تطبيق أندرويد',
-      rowMobileDesc: 'سكرول سلس، غلافات أوفلاين، مزامنة سحابية، وتشغيل فعلي على أندرويد 9',
+      rowMobileDesc: 'سكرول سلس، غلافات أوفلاين، مزامنة سحابية، وتشغيل فعلي على أندرويد 9.',
       rowWorker: 'المزامنة السحابية',
-      rowWorkerDesc: 'دخول خاص، ربط التلفزيون بـ 6 أرقام، حفظ التقدم، وتوصيل التحديثات',
-      rowSupply: 'الخصوصية والأمان',
-      rowSupplyPass: '100% آمن',
-      rowSupplyDesc: 'صفر مفاتيح مكشوفة، حظر كامل للنوافذ المزعجة، وتحديثات موثّقة',
+      rowWorkerDesc: 'دخول خاص، ربط التلفزيون بـ 6 أرقام، حفظ التقدم، وتحديثات آمنة.',
 
       footerCopy: 'تطوير محمد رضا — معرض أعمال MoStream.',
       footerGithub: 'GitHub',
-      footerPlatforms: 'التطبيقات',
-      footerArch: 'كيف يعمل',
       footerTop: 'العودة للأعلى',
     },
   };
 
+  // Interactive Scrollable Device Demo Data (pure app UI — zero Video Settings / Settings screens!)
+  const DEMO_DEVICES = {
+    tv: {
+      titleKey: 'tvTitle',
+      descKey: 'tvSummary',
+      chromeEn: 'MoStream · Samsung Smart TV (1080p)',
+      chromeAr: 'MoStream · تلفزيون سامسونج (1080p)',
+      slides: [
+        {
+          src: 'assets/img/tv/home.png',
+          pillEn: 'Home',
+          pillAr: 'الرئيسية',
+          titleEn: 'Living-Room Home',
+          titleAr: 'الواجهة الرئيسية',
+          subEn: 'Hero spotlight, trending shelves, and remote color-button shortcuts.',
+          subAr: 'عرض سينمائي مباشر مع قوائم التريندينج واختصارات ألوان الريموت.',
+        },
+        {
+          src: 'assets/img/tv/details.png',
+          pillEn: 'Collections',
+          pillAr: 'السلاسل',
+          titleEn: 'Movie Series Grouped Together',
+          titleAr: 'سلاسل الأفلام مجمّعة',
+          subEn: 'All parts of a movie franchise sorted newest-first with cast and trailers.',
+          subAr: 'كل أجزاء الفيلم مع بعض من الأحدث للأقدم مع طاقم العمل والإعلانات.',
+        },
+        {
+          src: 'assets/img/tv/search.png',
+          pillEn: 'Search',
+          pillAr: 'البحث',
+          titleEn: 'Fast Multi-Filter Search',
+          titleAr: 'بحث وفلاتر سريعة',
+          subEn: 'Filter by year, rating, genre, country, or anime in seconds.',
+          subAr: 'فلتر بالسنة والتقييم والنوع والبلد والأنمي في ثوانٍ.',
+        },
+      ],
+    },
+    desktop: {
+      titleKey: 'pcTitle',
+      descKey: 'pcSummary',
+      chromeEn: 'MoStream · Windows Desktop',
+      chromeAr: 'MoStream · تطبيق ويندوز',
+      slides: [
+        {
+          src: 'assets/img/desktop/trailer-pip.png',
+          pillEn: 'Trailer PiP',
+          pillAr: 'تريلر عائم',
+          titleEn: 'Floating Trailer Mini-Player',
+          titleAr: 'مشغل التريلر العائم',
+          subEn: 'Watch trailers in a draggable corner window while browsing the catalog.',
+          subAr: 'شاهد الإعلان في نافذة عائمة وأنت بتتصفح بقية الأفلام والمسلسلات.',
+        },
+        {
+          src: 'assets/img/desktop/home.png',
+          pillEn: 'Home',
+          pillAr: 'الرئيسية',
+          titleEn: 'Clean Desktop Home',
+          titleAr: 'واجهة ويندوز السريعة',
+          subEn: 'Instant startup with cached covers, fullscreen mode, and keyboard navigation.',
+          subAr: 'فتح فوري بغلافات محفوظة ووضع ملء الشاشة واختصارات الكيبورد.',
+        },
+        {
+          src: 'assets/img/desktop/details.png',
+          pillEn: 'Seasons',
+          pillAr: 'المواسم',
+          titleEn: 'Trailers, Cast & Seasons',
+          titleAr: 'إعلانات ومواسم منظمة',
+          subEn: 'Switch smoothly between official trailers and multi-season episode lists.',
+          subAr: 'تنقل بسهولة بين كل الإعلانات الرسمية وحلقات المواسم.',
+        },
+        {
+          src: 'assets/img/desktop/search.png',
+          pillEn: 'Search',
+          pillAr: 'البحث',
+          titleEn: 'Instant Search (Ctrl+K)',
+          titleAr: 'بحث فوري (Ctrl+K)',
+          subEn: 'Search thousands of movies and shows with zero delay.',
+          subAr: 'ابحث في آلاف الأفلام والمسلسلات فوراً بدون أي تأخير.',
+        },
+      ],
+    },
+    mobile: {
+      titleKey: 'mobTitle',
+      descKey: 'mobSummary',
+      chromeEn: 'MoStream · Android Mobile',
+      chromeAr: 'MoStream · تطبيق أندرويد',
+      slides: [
+        {
+          src: 'assets/img/mobile/home.png',
+          pillEn: 'Home',
+          pillAr: 'الرئيسية',
+          titleEn: 'Home & Top 10',
+          titleAr: 'الرئيسية وTop 10',
+          subEn: 'Trending picks, franchise part badges, and Continue Watching.',
+          subAr: 'أهم الأعمال اليومية، شارات الأجزاء، ومتابعة المشاهدة.',
+        },
+        {
+          src: 'assets/img/mobile/details.png',
+          pillEn: 'Collections',
+          pillAr: 'السلاسل',
+          titleEn: 'Full Movie Collections',
+          titleAr: 'أجزاء السلسلة معاً',
+          subEn: 'Every part of the series grouped newest-first with cast and trailers.',
+          subAr: 'كل أجزاء الفيلم مرتبة من الأحدث للأقدم مع طاقم العمل.',
+        },
+        {
+          src: 'assets/img/mobile/browse.png',
+          pillEn: 'Browse',
+          pillAr: 'التصفح',
+          titleEn: 'Smart Browse (6,800+ Titles)',
+          titleAr: 'تصفح سريع (+6,800 عمل)',
+          subEn: 'Explore movies, series, and anime with instant filter pills.',
+          subAr: 'استكشف الأفلام والمسلسلات والأنمي بفلاتر فورية.',
+        },
+        {
+          src: 'assets/img/mobile/search.png',
+          pillEn: 'Search',
+          pillAr: 'البحث',
+          titleEn: 'Instant Search',
+          titleAr: 'بحث فوري',
+          subEn: 'Fast results with offline cached covers and smooth scrolling.',
+          subAr: 'نتائج سريعة بغلافات محفوظة أوفلاين وسكرول سلس.',
+        },
+      ],
+    },
+  };
+
   let currentLang = 'en';
+  let currentDevice = 'tv';
+  let currentSlideIdx = 0;
 
-  function applyLanguage(lang) {
-    currentLang = lang === 'ar' ? 'ar' : 'en';
-    const dict = TRANSLATIONS[currentLang];
-    document.documentElement.lang = currentLang;
-    document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
-    document.title = dict.pageTitle;
+  const deviceTabs = Array.from(document.querySelectorAll('[role="tab"][data-device]'));
+  const deviceStage = document.getElementById('device-stage');
+  const deviceTitleEl = document.getElementById('demo-device-title');
+  const deviceDescEl = document.getElementById('demo-device-desc');
+  const deviceChromeTitle = document.getElementById('device-chrome-title');
+  const demoScroller = document.getElementById('demo-scroller');
+  const demoPillsEl = document.getElementById('demo-screen-pills');
+  const demoSlideTitle = document.getElementById('demo-slide-title');
+  const demoSlideSub = document.getElementById('demo-slide-sub');
+  const demoPrevBtn = document.getElementById('demo-prev-btn');
+  const demoNextBtn = document.getElementById('demo-next-btn');
+  const demoZoomBtn = document.getElementById('demo-zoom-btn');
 
-    document.querySelectorAll('[data-i18n]').forEach((el) => {
-      const key = el.getAttribute('data-i18n');
-      if (dict[key] !== undefined) {
-        if (dict[key].includes('<')) {
-          el.innerHTML = dict[key];
-        } else {
-          el.textContent = dict[key];
-        }
-      }
+  function updateDemoSlideMeta(idx) {
+    const dev = DEMO_DEVICES[currentDevice];
+    const safeIdx = Math.max(0, Math.min(idx, dev.slides.length - 1));
+    currentSlideIdx = safeIdx;
+    const slide = dev.slides[safeIdx];
+    const isAr = currentLang === 'ar';
+    demoSlideTitle.textContent = isAr ? slide.titleAr : slide.titleEn;
+    demoSlideSub.textContent = isAr ? slide.subAr : slide.subEn;
+
+    demoPillsEl.querySelectorAll('.demo-pill').forEach((btn, i) => {
+      btn.setAttribute('aria-pressed', String(i === safeIdx));
     });
-
-    document.querySelectorAll('[data-lang-opt]').forEach((span) => {
-      span.classList.toggle('active', span.getAttribute('data-lang-opt') === currentLang);
-    });
-
-    try {
-      localStorage.setItem('mostream_showcase_lang', currentLang);
-    } catch (_) {}
-
-    renderSimulator();
   }
 
-  // Accessible Platform Tabs (selection follows focus + ArrowLeft/Right/Home/End + find-in-page beforematch)
-  const tabs = Array.from(document.querySelectorAll('[role="tab"][data-platform]'));
-  const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+  function scrollToDemoSlide(idx, smooth = true) {
+    const dev = DEMO_DEVICES[currentDevice];
+    const safeIdx = Math.max(0, Math.min(idx, dev.slides.length - 1));
+    const slideEl = demoScroller.children[safeIdx];
+    if (slideEl) {
+      slideEl.scrollIntoView({
+        behavior: smooth && !window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'smooth' : 'auto',
+        inline: 'start',
+        block: 'nearest',
+      });
+    }
+    updateDemoSlideMeta(safeIdx);
+  }
 
-  function selectTab(targetTab, focusIt = false) {
-    const targetId = targetTab.getAttribute('id');
-    tabs.forEach((tab) => {
-      const active = tab === targetTab;
+  function renderDemoDevice(deviceKey, resetSlide = true) {
+    currentDevice = DEMO_DEVICES[deviceKey] ? deviceKey : 'tv';
+    const dev = DEMO_DEVICES[currentDevice];
+    const dict = TRANSLATIONS[currentLang];
+    const isAr = currentLang === 'ar';
+
+    deviceStage.setAttribute('data-device', currentDevice);
+    deviceTitleEl.textContent = dict[dev.titleKey];
+    deviceDescEl.textContent = dict[dev.descKey];
+    deviceChromeTitle.textContent = isAr ? dev.chromeAr : dev.chromeEn;
+
+    deviceTabs.forEach((tab) => {
+      const active = tab.getAttribute('data-device') === currentDevice;
       tab.setAttribute('aria-selected', String(active));
       tab.tabIndex = active ? 0 : -1;
     });
-    panels.forEach((panel) => {
-      const matches = panel.getAttribute('aria-labelledby') === targetId;
-      if (matches) {
-        panel.removeAttribute('hidden');
-      } else {
-        panel.setAttribute('hidden', 'until-found');
-      }
+
+    // Build screen jump pills
+    demoPillsEl.innerHTML = '';
+    dev.slides.forEach((s, i) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'demo-pill';
+      btn.textContent = isAr ? s.pillAr : s.pillEn;
+      btn.setAttribute('aria-pressed', String(i === (resetSlide ? 0 : currentSlideIdx)));
+      btn.addEventListener('click', () => scrollToDemoSlide(i, true));
+      demoPillsEl.appendChild(btn);
     });
-    if (focusIt) {
-      targetTab.focus();
-      targetTab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+
+    // Build scrollable slides
+    demoScroller.innerHTML = '';
+    dev.slides.forEach((s, i) => {
+      const slideDiv = document.createElement('div');
+      slideDiv.className = 'demo-slide';
+      const img = document.createElement('img');
+      img.src = s.src;
+      img.alt = isAr ? s.titleAr : s.titleEn;
+      img.loading = i === 0 ? 'eager' : 'lazy';
+      slideDiv.appendChild(img);
+      demoScroller.appendChild(slideDiv);
+    });
+
+    const targetIdx = resetSlide ? 0 : Math.min(currentSlideIdx, dev.slides.length - 1);
+    demoScroller.scrollLeft = 0;
+    updateDemoSlideMeta(targetIdx);
+    if (!resetSlide && targetIdx > 0) {
+      scrollToDemoSlide(targetIdx, false);
     }
   }
 
-  tabs.forEach((tab, idx) => {
-    tab.addEventListener('click', () => selectTab(tab, false));
+  // Sync active pill while user scrolls/swipes inside the device frame
+  let scrollRaf = 0;
+  demoScroller.addEventListener('scroll', () => {
+    if (scrollRaf) return;
+    scrollRaf = requestAnimationFrame(() => {
+      scrollRaf = 0;
+      const w = demoScroller.clientWidth || 1;
+      const rawIdx = Math.round(Math.abs(demoScroller.scrollLeft) / w);
+      if (rawIdx !== currentSlideIdx) updateDemoSlideMeta(rawIdx);
+    });
+  }, { passive: true });
+
+  // Pointer drag-to-scroll on desktop mouse for effortless interaction
+  let isDragging = false;
+  let dragStartX = 0;
+  let dragStartScroll = 0;
+  demoScroller.addEventListener('pointerdown', (e) => {
+    if (e.pointerType !== 'mouse') return;
+    isDragging = true;
+    dragStartX = e.clientX;
+    dragStartScroll = demoScroller.scrollLeft;
+  });
+  window.addEventListener('pointermove', (e) => {
+    if (!isDragging) return;
+    demoScroller.scrollLeft = dragStartScroll - (e.clientX - dragStartX);
+  });
+  window.addEventListener('pointerup', () => {
+    isDragging = false;
+  });
+
+  demoPrevBtn.addEventListener('click', () => {
+    const dev = DEMO_DEVICES[currentDevice];
+    scrollToDemoSlide((currentSlideIdx - 1 + dev.slides.length) % dev.slides.length, true);
+  });
+  demoNextBtn.addEventListener('click', () => {
+    const dev = DEMO_DEVICES[currentDevice];
+    scrollToDemoSlide((currentSlideIdx + 1) % dev.slides.length, true);
+  });
+
+  deviceTabs.forEach((tab, idx) => {
+    tab.addEventListener('click', () => renderDemoDevice(tab.getAttribute('data-device'), true));
     tab.addEventListener('keydown', (e) => {
       const isRtl = document.documentElement.dir === 'rtl';
       let nextIdx = null;
-      if (e.key === 'ArrowRight') nextIdx = (idx + (isRtl ? -1 : 1) + tabs.length) % tabs.length;
-      else if (e.key === 'ArrowLeft') nextIdx = (idx + (isRtl ? 1 : -1) + tabs.length) % tabs.length;
+      if (e.key === 'ArrowRight') nextIdx = (idx + (isRtl ? -1 : 1) + deviceTabs.length) % deviceTabs.length;
+      else if (e.key === 'ArrowLeft') nextIdx = (idx + (isRtl ? 1 : -1) + deviceTabs.length) % deviceTabs.length;
       else if (e.key === 'Home') nextIdx = 0;
-      else if (e.key === 'End') nextIdx = tabs.length - 1;
+      else if (e.key === 'End') nextIdx = deviceTabs.length - 1;
       if (nextIdx !== null) {
         e.preventDefault();
-        selectTab(tabs[nextIdx], true);
+        const target = deviceTabs[nextIdx];
+        renderDemoDevice(target.getAttribute('data-device'), true);
+        target.focus();
       }
     });
   });
 
-  panels.forEach((panel) => {
-    panel.addEventListener('beforematch', () => {
-      const ownerId = panel.getAttribute('aria-labelledby');
-      const ownerTab = tabs.find((t) => t.id === ownerId);
-      if (ownerTab) selectTab(ownerTab, false);
-    });
-  });
-
-  // Native <dialog> Screenshot Lightbox with gallery navigation & Safari closedby fallback
+  // Native <dialog> Lightbox
   const lightbox = document.getElementById('lightbox-dialog');
   const lbImg = document.getElementById('lightbox-img');
   const lbTitle = document.getElementById('lightbox-title');
@@ -483,8 +514,8 @@
     const dict = TRANSLATIONS[currentLang];
     lbImg.src = item.src;
     lbImg.alt = item.alt;
-    lbTitle.textContent = dict[item.titleKey] || item.alt;
-    lbCaption.textContent = dict[item.captionKey] || '';
+    lbTitle.textContent = item.titleDirect || dict[item.titleKey] || item.alt;
+    lbCaption.textContent = item.captionDirect || dict[item.captionKey] || '';
     lbCounter.textContent = `${activeLightboxIndex + 1} / ${activeLightboxItems.length}`;
     const multi = activeLightboxItems.length > 1;
     lbPrev.hidden = !multi;
@@ -492,25 +523,34 @@
     lbCounter.hidden = !multi;
   }
 
-  function openLightboxFromButton(btn) {
-    const scope = btn.closest('.platform-panel, [data-gallery]');
-    const triggers = scope
-      ? Array.from(scope.querySelectorAll('[data-lightbox-src]'))
-      : [btn];
-
-    activeLightboxItems = triggers.map((el) => ({
-      src: el.getAttribute('data-lightbox-src') || '',
-      titleKey: el.getAttribute('data-lightbox-title-key') || '',
-      captionKey: el.getAttribute('data-lightbox-caption-key') || '',
-      alt: el.querySelector('img')?.alt || '',
+  demoZoomBtn.addEventListener('click', () => {
+    const dev = DEMO_DEVICES[currentDevice];
+    const isAr = currentLang === 'ar';
+    activeLightboxItems = dev.slides.map((s) => ({
+      src: s.src,
+      alt: isAr ? s.titleAr : s.titleEn,
+      titleDirect: isAr ? s.titleAr : s.titleEn,
+      captionDirect: isAr ? s.subAr : s.subEn,
     }));
-    activeLightboxIndex = Math.max(0, triggers.indexOf(btn));
+    activeLightboxIndex = currentSlideIdx;
     renderLightboxItem();
     lightbox.showModal();
-  }
+  });
 
   document.querySelectorAll('[data-lightbox-src]').forEach((btn) => {
-    btn.addEventListener('click', () => openLightboxFromButton(btn));
+    btn.addEventListener('click', () => {
+      const scope = btn.closest('[data-gallery]');
+      const triggers = scope ? Array.from(scope.querySelectorAll('[data-lightbox-src]')) : [btn];
+      activeLightboxItems = triggers.map((el) => ({
+        src: el.getAttribute('data-lightbox-src') || '',
+        titleKey: el.getAttribute('data-lightbox-title-key') || '',
+        captionKey: el.getAttribute('data-lightbox-caption-key') || '',
+        alt: el.querySelector('img')?.alt || '',
+      }));
+      activeLightboxIndex = Math.max(0, triggers.indexOf(btn));
+      renderLightboxItem();
+      lightbox.showModal();
+    });
   });
 
   function stepLightbox(delta) {
@@ -551,7 +591,7 @@
     });
   }
 
-  // Interactive 4-Server Failover Simulator (anonymized server labels)
+  // Interactive 4-Server Skip Simulator (anonymized Server 1-4)
   const MODERN_PROVIDERS = [
     { id: 'server-1', nameEn: 'Server 1', nameAr: 'سيرفر 1', latency: '14ms', mirrors: ['Auto', 'Node 1', 'Node 2'], legacyDemoted: false },
     { id: 'server-2', nameEn: 'Server 2', nameAr: 'سيرفر 2', latency: '19ms', mirrors: ['Auto', 'Node 1', 'Node 2'], legacyDemoted: false },
@@ -664,8 +704,31 @@
   });
 
   // Language Toggle
-  const langToggle = document.getElementById('lang-toggle');
-  langToggle.addEventListener('click', () => {
+  function applyLanguage(lang) {
+    currentLang = lang === 'ar' ? 'ar' : 'en';
+    const dict = TRANSLATIONS[currentLang];
+    document.documentElement.lang = currentLang;
+    document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+    document.title = dict.pageTitle;
+
+    document.querySelectorAll('[data-i18n]').forEach((el) => {
+      const key = el.getAttribute('data-i18n');
+      if (dict[key] !== undefined) el.textContent = dict[key];
+    });
+
+    document.querySelectorAll('[data-lang-opt]').forEach((span) => {
+      span.classList.toggle('active', span.getAttribute('data-lang-opt') === currentLang);
+    });
+
+    try {
+      localStorage.setItem('mostream_showcase_lang', currentLang);
+    } catch (_) {}
+
+    renderDemoDevice(currentDevice, false);
+    renderSimulator();
+  }
+
+  document.getElementById('lang-toggle').addEventListener('click', () => {
     applyLanguage(currentLang === 'en' ? 'ar' : 'en');
   });
 
