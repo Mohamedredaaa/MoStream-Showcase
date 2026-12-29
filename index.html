@@ -52,38 +52,38 @@
     <section class="hero-stage" id="hero-stage">
       <div class="container hero-grid">
         <div class="hero-editorial">
-          <h1 class="hero-title" id="hero-heading" tabindex="-1" data-i18n="heroTitle">One streaming suite. Built natively for every screen.</h1>
+          <h1 class="hero-title" id="hero-heading" tabindex="-1" data-i18n="heroTitle">Watch everywhere. Built for every screen.</h1>
           <p class="hero-lead" data-i18n="heroLead">
-            Four production runtimes from one unified monorepo—zero-framework Vanilla JS for Samsung Tizen TVs, Rust &amp; Tauri v2 for Windows PCs, Kotlin &amp; Jetpack Compose for Android phones, synchronized on Cloudflare Workers &amp; D1.
+            One fast streaming app for Samsung TV, Windows, and Android. Start on any device and pick up right where you left off.
           </p>
 
           <div class="hero-actions">
             <a href="#platforms" class="btn btn-primary" id="hero-primary-action">
               <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4l15 8-15 8V4z" fill="currentColor"/></svg>
-              <span data-i18n="heroPrimaryCta">Explore All 4 Platforms</span>
+              <span data-i18n="heroPrimaryCta">Explore the Apps</span>
             </a>
             <a href="#architecture" class="btn btn-secondary">
               <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
-              <span data-i18n="heroSecondaryCta">Inspect Architecture</span>
+              <span data-i18n="heroSecondaryCta">See How It Works</span>
             </a>
           </div>
 
-          <dl class="proof-strip" aria-label="Release telemetry">
+          <dl class="proof-strip" aria-label="Highlights">
             <div class="proof-item">
-              <dt data-i18n="proofTestsLabel">Automated Tests</dt>
-              <dd><span class="mono-num">1,585</span> <span class="proof-sub" data-i18n="proofTestsSub">+ 13 E2E</span></dd>
+              <dt data-i18n="proofTestsLabel">Platforms</dt>
+              <dd><span class="mono-num">3</span> <span class="proof-sub" data-i18n="proofTestsSub">TV · PC · Phone</span></dd>
             </div>
             <div class="proof-item">
-              <dt data-i18n="proofBinariesLabel">Shipped Footprint</dt>
+              <dt data-i18n="proofBinariesLabel">App Size</dt>
               <dd><span class="mono-num">1.05–3.48</span> <span class="proof-sub">MB</span></dd>
             </div>
             <div class="proof-item">
-              <dt data-i18n="proofCatalogLabel">Offline Catalog</dt>
+              <dt data-i18n="proofCatalogLabel">Ready Offline</dt>
               <dd><span class="mono-num">7,451</span> <span class="proof-sub" data-i18n="proofCatalogSub">titles</span></dd>
             </div>
             <div class="proof-item">
-              <dt data-i18n="proofReleaseLabel">Unified Release</dt>
-              <dd><span class="mono-num">v2.4.4</span></dd>
+              <dt data-i18n="proofReleaseLabel">Tests Passing</dt>
+              <dd><span class="mono-num">1,585+</span></dd>
             </div>
           </dl>
         </div>
@@ -390,14 +390,14 @@
 
               <div class="worker-console">
                 <div class="worker-endpoints">
-                  <h4 data-i18n="wkRoutesTitle">Edge API Surface</h4>
+                  <h4 data-i18n="wkRoutesTitle">What Stays Synced</h4>
                   <ul class="route-list" role="list">
-                    <li><span class="http-verb verb-post">POST</span><code>/v1/auth/register · /login · /logout</code><span class="route-note" data-i18n="wkRoute1">PBKDF2-SHA256 (100k iter) + allowlist</span></li>
-                    <li><span class="http-verb verb-get">GET</span><code>/v1/auth/devices · DELETE /:id</code><span class="route-note" data-i18n="wkRoute2">SHA-256 hashed bearer tokens &amp; instant revoke</span></li>
-                    <li><span class="http-verb verb-post">POST</span><code>/v1/auth/pair/start · /approve · /poll</code><span class="route-note" data-i18n="wkRoute3">300s 6-digit TV code, AES-256-GCM handoff</span></li>
-                    <li><span class="http-verb verb-post">SYNC</span><code>/v1/sync/pull · /v1/sync/push</code><span class="route-note" data-i18n="wkRoute4">Monotonic seq delta log, LWW &amp; watermarks</span></li>
-                    <li><span class="http-verb verb-get">GET</span><code>/v1/subtitles/subsource/search · /download</code><span class="route-note" data-i18n="wkRoute5">Authenticated backup search + server-side ZIP extract</span></li>
-                    <li><span class="http-verb verb-get">GET</span><code>/v1/updates/releases · /assets/:id</code><span class="route-note" data-i18n="wkRoute6">Private GitHub Releases OTA proxy (zero client PATs)</span></li>
+                    <li><span class="http-verb verb-post">AUTH</span><strong>Private Account</strong><span class="route-note" data-i18n="wkRoute1">Private account sign-in protected with strong encryption</span></li>
+                    <li><span class="http-verb verb-get">DEVICES</span><strong>Device Manager</strong><span class="route-note" data-i18n="wkRoute2">View signed-in devices and remove any device anytime</span></li>
+                    <li><span class="http-verb verb-post">PAIR</span><strong>6-Digit TV Link</strong><span class="route-note" data-i18n="wkRoute3">Link your Samsung TV in seconds with a 6-digit code</span></li>
+                    <li><span class="http-verb verb-post">SYNC</span><strong>Progress &amp; My List</strong><span class="route-note" data-i18n="wkRoute4">Exact watch time, episode progress, and My List everywhere</span></li>
+                    <li><span class="http-verb verb-get">SUBS</span><strong>Fast Subtitles</strong><span class="route-note" data-i18n="wkRoute5">Backup Arabic &amp; English subtitles delivered fast</span></li>
+                    <li><span class="http-verb verb-get">OTA</span><strong>Direct Updates</strong><span class="route-note" data-i18n="wkRoute6">Direct in-app updates across Mobile, PC, and TV</span></li>
                   </ul>
                 </div>
 
@@ -433,23 +433,23 @@
           <!-- Visual Architecture Topology -->
           <div class="arch-diagram-panel">
             <div class="arch-diagram-head">
-              <h3 data-i18n="topoTitle">Cross-Platform Data &amp; Sync Topology</h3>
-              <span class="mono-tag">packages/shared-core → 3 Clients ↔ Edge D1</span>
+              <h3 data-i18n="topoTitle">How Everything Connects</h3>
+              <span class="mono-tag">TV · PC · Android ↔ Cloud Sync</span>
             </div>
             <div class="topo-columns">
               <div class="topo-col">
                 <h4 class="topo-col-title" data-i18n="topoClients">Hardware-Tuned Clients</h4>
                 <div class="topo-node node-tv">
                   <strong>Samsung Smart TV</strong>
-                  <span>Tizen Vanilla JS · 1080p D-Pad</span>
+                  <span>Tizen TV · Remote First</span>
                 </div>
                 <div class="topo-node node-pc">
-                  <strong>Windows Desktop PC</strong>
-                  <span>Rust Tauri v2 · WebView2 · Trailer PiP</span>
+                  <strong>Windows Desktop</strong>
+                  <span>Native PC · Floating Trailers</span>
                 </div>
                 <div class="topo-node node-mob">
                   <strong>Android Mobile</strong>
-                  <span>Kotlin Compose · Media3 · Android 9–16</span>
+                  <span>Android 9–16 · Offline Covers</span>
                 </div>
               </div>
 
@@ -464,16 +464,16 @@
               <div class="topo-col topo-col-center">
                 <h4 class="topo-col-title" data-i18n="topoEdge">Cloudflare Edge &amp; Core</h4>
                 <div class="topo-node node-edge">
-                  <strong>services/sync-worker</strong>
-                  <span data-i18n="topoWorkerDesc">PBKDF2 Auth · 6-Digit AES-GCM Pair · Delta LWW · SubSource &amp; OTA Proxy</span>
+                  <strong>Cloud Sync API</strong>
+                  <span data-i18n="topoWorkerDesc">Syncs watch progress, My List, TV pairing &amp; app updates</span>
                 </div>
                 <div class="topo-node node-d1">
-                  <strong>Cloudflare D1 SQLite</strong>
-                  <span data-i18n="topoD1Desc">10 Tables · Monotonic seq · Tombstones · Watermarks</span>
+                  <strong>Cloud Storage (D1)</strong>
+                  <span data-i18n="topoD1Desc">Fast edge storage keeping every device up to date</span>
                 </div>
                 <div class="topo-node node-core">
-                  <strong>packages/shared-core</strong>
-                  <span data-i18n="topoCoreDesc">7,451 Titles · Movie Collections · ContentShield · FilterEngine</span>
+                  <strong>Shared Library</strong>
+                  <span data-i18n="topoCoreDesc">7,451 titles, movie collections &amp; Kids safety rules</span>
                 </div>
               </div>
 
@@ -492,8 +492,8 @@
                   <span data-i18n="topoTmdbDesc">24h Delta Refresh · Cast · Air Dates</span>
                 </div>
                 <div class="topo-node node-ext">
-                  <strong>Subtitle Pipeline</strong>
-                  <span>Wyzie → SubDL → SubSource</span>
+                  <strong data-i18n="topoSubTitle">Subtitles</strong>
+                  <span data-i18n="topoSubDesc">Instant Arabic &amp; English with live sync</span>
                 </div>
                 <div class="topo-node node-ext">
                   <strong data-i18n="topoMeshTitle">4-Server Streaming Mesh</strong>
@@ -557,8 +557,8 @@
 
           <li class="ledger-row">
             <div class="ledger-lead">
-              <h3 data-i18n="str2Title">Android 9 &amp; Huawei EMUI WebView Hardening</h3>
-              <span class="ledger-tag">WebViewCompatPolicy · −45% RAM</span>
+              <h3 data-i18n="str2Title">Smooth on Older Phones</h3>
+              <span class="ledger-tag">Android 9 – 16 · −45% RAM</span>
             </div>
             <p class="ledger-body" data-i18n="str2Body">
               Automatically detects legacy OEM engines (<code>com.huawei.webview</code> / Chromium &lt; 105), promotes ES2020-safe providers first, injects lightweight ES5 polyfills (<code>Object.hasOwn</code>, <code>Array/String.prototype.at</code>), recovers renderer crashes up to 2× in <code>onRenderProcessGone</code>, and trims Home RAM from 206 MB down to 114 MB.
@@ -567,8 +567,8 @@
 
           <li class="ledger-row">
             <div class="ledger-lead">
-              <h3 data-i18n="str3Title">3-Bucket WebP &amp; Permanent Pinned Artwork Cache</h3>
-              <span class="ledger-tag">Top 250 · 2026+ · WebP −50%</span>
+              <h3 data-i18n="str3Title">Offline Poster Cache</h3>
+              <span class="ledger-tag">Instant Covers · Half the Space</span>
             </div>
             <p class="ledger-body" data-i18n="str3Body">
               Eliminates repetitive cover redownloads without bloating storage: permanently pins posters for Top 250 classics, 2026+ releases, Trending, My List, and watched titles, isolates large <code>w780</code> backdrops into a capped bucket, compresses Android images to WebP, and exposes a live storage meter in Settings.
@@ -577,8 +577,8 @@
 
           <li class="ledger-row">
             <div class="ledger-lead">
-              <h3 data-i18n="str4Title">Wyzie-First Bilingual Subtitles &amp; Live Dialogue Sync</h3>
-              <span class="ledger-tag">Wyzie → SubDL → SubSource</span>
+              <h3 data-i18n="str4Title">Effortless Arabic &amp; English Subtitles</h3>
+              <span class="ledger-tag">Auto-Sync · Arabic RTL · Custom Files</span>
             </div>
             <p class="ledger-body" data-i18n="str4Body">
               Prioritizes Wyzie and SubDL with an authenticated Worker-proxied SubSource backup (automatic ZIP extraction), paired with one-press Auto-Sync to Dialogue, ±0.5s / ±1.0s offset steppers, custom <code>.SRT/.VTT</code> loading, and full RTL Arabic rendering across all 3 screens.
@@ -587,8 +587,8 @@
 
           <li class="ledger-row">
             <div class="ledger-lead">
-              <h3 data-i18n="str5Title">Defense-in-Depth Security &amp; Private-Repo SHA-256 OTA</h3>
-              <span class="ledger-tag">RedirectGuard · ContentShield · FIPS 180-4</span>
+              <h3 data-i18n="str5Title">Safe for the Whole Family</h3>
+              <span class="ledger-tag">Popup Shield · Kids PIN · Verified Updates</span>
             </div>
             <p class="ledger-body" data-i18n="str5Body">
               Blocks popups and off-origin escapes in Rust (<code>navigation_policy.rs</code>), Android (<code>RedirectGuard</code>), and TV (<code>AdShield</code>); isolates Kids profiles behind salted PBKDF2 <code>GuardianPin</code>; and delivers in-app private-repo updates verified against <code>SHA256SUMS.txt</code> and binary magic headers before launch.
@@ -624,33 +624,33 @@
             <tbody>
               <tr>
                 <th scope="row" data-i18n="rowTv">Samsung Smart TV</th>
-                <td><code>Vitest</code> · 55 files + <code>e2e v0.26.1</code></td>
-                <td class="mono-num status-pass">702 + 6 E2E</td>
-                <td data-i18n="rowTvDesc">Failover cascade, 2D D-pad focus, FilterEngine, and &lt; 2,500 KB Tizen unpacked <code>.wgt</code> budget</td>
+                <td>Tizen · Vanilla JS</td>
+                <td class="mono-num status-pass">708</td>
+                <td data-i18n="rowTvDesc">Remote navigation, server switching, filters, and ultra-light 1.05 MB TV package</td>
               </tr>
               <tr>
-                <th scope="row" data-i18n="rowDesktop">Windows Desktop PC</th>
-                <td><code>Vitest</code> (58 files) · <code>Cargo</code> · <code>e2e v0.26.1</code></td>
-                <td class="mono-num status-pass">692 + 19 + 3 E2E</td>
-                <td data-i18n="rowDesktopDesc">Trailer PiP, Movie Collections, Rust origin allowlist, FIPS 180-4 SHA-256 updater, subtitle sync</td>
+                <th scope="row" data-i18n="rowDesktop">Windows Desktop</th>
+                <td>Rust · Tauri v2</td>
+                <td class="mono-num status-pass">714</td>
+                <td data-i18n="rowDesktopDesc">Floating trailer player, movie collections, popup blocking, and verified updates</td>
               </tr>
               <tr>
                 <th scope="row" data-i18n="rowMobile">Android Mobile</th>
-                <td><code>Gradle JUnit</code> · <code>Lint</code> · <code>@e2e-dev/mobile</code></td>
-                <td class="mono-num status-pass">151 + 4 Live E2E</td>
-                <td data-i18n="rowMobileDesc"><code>WebViewCompatPolicy</code>, <code>StreamDiagnostics</code>, <code>CloudSyncPolicy</code>, <code>AppUpdatePolicy</code>, live Android 9 playback</td>
+                <td>Kotlin · Jetpack Compose</td>
+                <td class="mono-num status-pass">155</td>
+                <td data-i18n="rowMobileDesc">Smooth scrolling, offline covers, cloud sync, and live Android 9 playback</td>
               </tr>
               <tr>
-                <th scope="row" data-i18n="rowWorker">Cloudflare Sync Worker</th>
-                <td><code>@cloudflare/vitest-plugin</code> · 6 files</td>
-                <td class="mono-num status-pass">21 / 21</td>
-                <td data-i18n="rowWorkerDesc">PBKDF2 auth, AES-256-GCM TV pairing, monotonic LWW merge, watermarks, SubSource &amp; OTA proxy</td>
+                <th scope="row" data-i18n="rowWorker">Cloud Sync</th>
+                <td>Cloudflare Workers · D1</td>
+                <td class="mono-num status-pass">21</td>
+                <td data-i18n="rowWorkerDesc">Private sign-in, 6-digit TV pairing, progress sync, and update delivery</td>
               </tr>
               <tr>
-                <th scope="row" data-i18n="rowSupply">Supply Chain &amp; Secrets</th>
-                <td>Automated <code>.env</code> scan + <code>SHA256SUMS.txt</code></td>
-                <td class="mono-num status-pass" data-i18n="rowSupplyPass">0 Leaks</td>
-                <td data-i18n="rowSupplyDesc">Zero API keys or live Worker URLs in git history; every release binary verified by SHA-256 digest</td>
+                <th scope="row" data-i18n="rowSupply">Privacy &amp; Security</th>
+                <td>Automated Security Checks</td>
+                <td class="mono-num status-pass" data-i18n="rowSupplyPass">100% Clean</td>
+                <td data-i18n="rowSupplyDesc">Zero exposed keys, strict popup blocking, and verified release files</td>
               </tr>
             </tbody>
           </table>
