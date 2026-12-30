@@ -5,6 +5,9 @@
 - Official Showcase: https://mohamedredaaa.github.io/MoStream-Showcase/
 - GitHub Showcase Repository: https://github.com/Mohamedredaaa/MoStream-Showcase
 - Author: Mohamed Reda (https://github.com/Mohamedredaaa)
+- LinkedIn: https://www.linkedin.com/in/mohamed-amer-2b5754190/
+- Work Email: moamer.work@gmail.com
+- WhatsApp: https://wa.me/966541688578 (+966 54 168 8578)
 - Release Version: v2.4.4
 - Languages: English (LTR) & Arabic (RTL)
 - Availability: Private personal engineering showcase (no public binary downloads)

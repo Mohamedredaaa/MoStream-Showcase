@@ -106,6 +106,7 @@
 
       footerCopy: 'Built by Mohamed Reda — MoStream Showcase.',
       footerGithub: 'GitHub',
+      footerWhatsapp: 'WhatsApp',
       footerTop: 'Back to Top',
     },
 
@@ -213,6 +214,7 @@
 
       footerCopy: 'تطوير محمد رضا — معرض أعمال MoStream.',
       footerGithub: 'GitHub',
+      footerWhatsapp: 'واتساب',
       footerTop: 'العودة للأعلى',
     },
   };
