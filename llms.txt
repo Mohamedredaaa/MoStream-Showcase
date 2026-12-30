@@ -1,0 +1,26 @@
+# MoStream
+
+> MoStream is a lightweight, fast cross-platform streaming application suite engineered by Mohamed Reda for Samsung Smart TV (Tizen), Windows Desktop (Rust + Tauri v2), and Android Mobile (Kotlin + Jetpack Compose), unified by a real-time Cloudflare Workers + D1 cloud sync backend.
+
+- Official Showcase: https://mohamedredaaa.github.io/MoStream-Showcase/
+- GitHub Showcase Repository: https://github.com/Mohamedredaaa/MoStream-Showcase
+- Author: Mohamed Reda (https://github.com/Mohamedredaaa)
+- Release Version: v2.4.4
+- Languages: English (LTR) & Arabic (RTL)
+- Availability: Private personal engineering showcase (no public binary downloads)
+
+## Platforms & Footprint
+
+- **Samsung Smart TV (Tizen · Vanilla JS · 1.05 MB):** Native 1080p living-room UI engineered for D-pad remote navigation, color-button shortcuts, instant Arabic/English subtitles, and 6-digit cloud pairing.
+- **Windows Desktop (Rust · Tauri v2 · 2.94 MB):** Lightweight native desktop client featuring a floating Picture-in-Picture (PiP) trailer player, instant `Ctrl+K` global search, popup blocking, movie collections, and automatic updates.
+- **Android Mobile (Kotlin · Jetpack Compose · 3.48 MB):** Smooth, responsive mobile client supporting Android 9 through Android 16 with adaptive low-RAM mode (45% lower RAM usage on older devices), WebP offline cover caching, and swipe-friendly browsing.
+- **Cloud Sync Backend (Cloudflare Workers · D1):** Private real-time synchronization for Continue Watching, My List, watch progress, and 6-digit Smart TV device linking.
+
+## Core Strengths
+
+1. **Instant Server Switching (Server 1 – Server 4):** Automatically selects the fastest responding server, lets users skip slow servers forward in one click without restarting the loop, and pauses the stall timer until playback begins.
+2. **Real-Time Cross-Device Sync:** Start watching on TV and resume seamlessly on Windows or Android.
+3. **Offline-Ready Catalog:** 7,451 titles indexed with local WebP poster caching for instant scrolling without re-downloading artwork.
+4. **Movie Collections & Floating Trailers:** Multi-part movie franchises grouped newest-first like TV seasons, plus floating PiP trailers on Windows Desktop.
+5. **Bilingual RTL/LTR & Family Safety:** Full Arabic and English UI, one-tap Arabic/English subtitles, built-in popup protection, and PIN-locked Kids Mode.
+6. **Verified Engineering Quality:** Over 1,585 automated tests across Samsung Smart TV (700 tests), Windows Desktop (714 tests), Android Mobile (155 tests), and Cloud Sync (21 tests).

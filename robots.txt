@@ -1,0 +1,30 @@
+# MoStream Showcase — Search Engine & AI Crawler Rules (SEO + GEO)
+
+User-agent: *
+Allow: /
+
+# Explicitly allow AI search & Generative Engine Optimization (GEO) crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://mohamedredaaa.github.io/MoStream-Showcase/sitemap.xml
+# AI-readable project summary (llms.txt)
+# https://mohamedredaaa.github.io/MoStream-Showcase/llms.txt

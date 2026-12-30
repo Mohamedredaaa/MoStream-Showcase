@@ -1,0 +1,17 @@
+{
+  "name": "MoStream — Watch Everywhere",
+  "short_name": "MoStream",
+  "description": "One fast streaming app built natively for Samsung Smart TV, Windows Desktop, and Android Mobile.",
+  "start_url": "/MoStream-Showcase/",
+  "scope": "/MoStream-Showcase/",
+  "display": "standalone",
+  "background_color": "#0b0c10",
+  "theme_color": "#0b0c10",
+  "icons": [
+    {
+      "src": "assets/img/brand-mark.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

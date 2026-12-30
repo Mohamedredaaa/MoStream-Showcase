@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://mohamedredaaa.github.io/MoStream-Showcase/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://mohamedredaaa.github.io/MoStream-Showcase/assets/img/hero-showcase.png</image:loc>
+      <image:title>MoStream — Watch Everywhere on Samsung Smart TV, Windows PC, and Android</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mohamedredaaa.github.io/MoStream-Showcase/assets/img/promo/promo-sync.png</image:loc>
+      <image:title>MoStream Real-Time Cloud Sync Across TV, PC, and Phone</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mohamedredaaa.github.io/MoStream-Showcase/assets/img/promo/promo-tv-cinema.png</image:loc>
+      <image:title>MoStream Samsung Tizen Smart TV Living-Room Experience</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mohamedredaaa.github.io/MoStream-Showcase/assets/img/promo/promo-desktop-pip.png</image:loc>
+      <image:title>MoStream Windows Desktop App with Floating Trailer PiP</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mohamedredaaa.github.io/MoStream-Showcase/assets/img/promo/promo-mobile-speed.png</image:loc>
+      <image:title>MoStream Android Mobile App Built with Kotlin and Jetpack Compose</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mohamedredaaa.github.io/MoStream-Showcase/llms.txt</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>
